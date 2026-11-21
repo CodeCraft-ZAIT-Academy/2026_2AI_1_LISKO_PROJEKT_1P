@@ -4,11 +4,13 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <link rel="stylesheet" href="./style.css" />
-    <link rel="icon" href="…">
+    <link rel="icon" href="img/icon.png">
     <title>SerialHub</title>
 
     <script src="https://kit.fontawesome.com/7fe7b50c86.js" crossorigin="anonymous"></script>
+    <script type="text/javascript" src="script.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -24,22 +26,29 @@
             </svg>
         </a>
 
-        <nav class="nav">
+        <nav class="nav" aria-label="Main nav">
             <a href="./index.html" class="nav_link" aria-current="page">Home</a>
             <a href="./series.html" class="nav_link">Series</a>
             <a href="./contact.html" class="nav_link">Contact</a>
         </nav>
 
-        <div class="input_container">
+        <div class="input_container" id="search_box">
             <i class="fa-solid fa-magnifying-glass input_icon_search" aria-hidden="true"></i>
+
             <input class="search_bar" type="text" placeholder="Search shows, genres, cast..."
                 aria-label="Search shows, genres, cast" />
+
             <button class="btn_clear" type="button" aria-label="Clear search">
                 <i class="fa-solid fa-xmark fa-lg" aria-hidden="true"></i>
             </button>
         </div>
 
         <div class="header_actions">
+
+            <button class="header_btn header_btn_search" type="button" aria-label="Open search" aria-expanded="false"
+                aria-controls="search_box">
+                <i class="fa-solid fa-magnifying-glass header_btn_icon" aria-hidden="true"></i>
+            </button>
 
             <button class="header_btn" type="button" popovertarget="notifications_panel" aria-label="Notifications">
                 <i class="fa-regular fa-bell header_btn_icon header_btn_icon_noti" aria-hidden="true"></i>
@@ -49,10 +58,10 @@
                 <i class="fa-regular fa-user header_btn_icon" aria-hidden="true"></i>
             </button>
 
-            <div id="notifications_panel" class="header_panel" popover>
+            <div id="notifications_panel" class="header_panel" popover="auto">
                 <div class="notifications_header">
                     <h2 class="notifications_heading">Notifications</h2>
-                    <span class="notifications_count">5</span>
+                    <span class="notifications_count">2</span>
                     <button class="notifications_mark" type="button">Mark all read</button>
                     <button class="notifications_close" type="button" popovertarget="notifications_panel"
                         popovertargetaction="hide" aria-label="Close"><i class="fa-solid fa-x"
@@ -61,7 +70,7 @@
                 <ul class="notifications_list">
                     <li class="notifications_item notifications_item_unread">
                         <a class="notifications_link" href="./detail.html">
-                            <img class="notifications_img" alt="" src="./img/Vision.jpg" loading="lazy">
+                            <img class="notifications_img" alt="" src="img/posters/visionquest.webp" loading="lazy">
                             <div class="notifications_text">
                                 <div class="notifications_row">
                                     <span class="notifications_item_title">VisionQuest</span>
@@ -76,11 +85,12 @@
                     </li>
                     <li class="notifications_item notifications_item_unread">
                         <a class="notifications_link" href="./detail.html">
-                            <img class="notifications_img" alt="" src="./img/Jojo.webp" loading="lazy">
+                            <img class="notifications_img" alt="" src="img/posters/jojo-steel-ball-run.webp"
+                                loading="lazy">
                             <div class="notifications_text">
                                 <div class="notifications_row">
                                     <span class="notifications_item_title">JoJo's Bizarre Adventure: Steel Ball
-                                        Run 000000000000000</span>
+                                        Run</span>
                                     <span class="notifications_item_desc">Season 6, Episode 8</span>
                                 </div>
                                 <div class="notifications_meta">
@@ -90,9 +100,10 @@
                             </div>
                         </a>
                     </li>
-                    <li class="notifications_item notifications_item_unread">
+                    <li class="notifications_item">
                         <a class="notifications_link" href="./detail.html">
-                            <img class="notifications_img" alt="" src="./img/Dexter.jpg" loading="lazy">
+                            <img class="notifications_img" alt="" src="img/posters/dexter-resurrection.webp"
+                                loading="lazy">
                             <div class="notifications_text">
                                 <div class="notifications_row">
                                     <span class="notifications_item_title">Dexter: Resurrection</span>
@@ -105,9 +116,9 @@
                             </div>
                         </a>
                     </li>
-                    <li class="notifications_item notifications_item_unread">
+                    <li class="notifications_item">
                         <a class="notifications_link" href="./detail.html">
-                            <img class="notifications_img" alt="" src="./img/Tulsa_King.jpg" loading="lazy">
+                            <img class="notifications_img" alt="" src="img/posters/tulsa-king.webp" loading="lazy">
                             <div class="notifications_text">
                                 <div class="notifications_row">
                                     <span class="notifications_item_title">Tulsa King</span>
@@ -120,9 +131,10 @@
                             </div>
                         </a>
                     </li>
-                    <li class="notifications_item notifications_item_unread">
+                    <li class="notifications_item">
                         <a class="notifications_link" href="./detail.html">
-                            <img class="notifications_img" alt="" src="./img/DragonBall.jpg" loading="lazy">
+                            <img class="notifications_img" alt="" src="img/posters/dragon-ball-super.webp"
+                                loading="lazy">
                             <div class="notifications_text">
                                 <div class="notifications_row">
                                     <span class="notifications_item_title">Dragon Ball Super: Beerus</span>
@@ -138,12 +150,15 @@
                 </ul>
             </div>
 
-            <div id="profile_panel" class="header_panel" popover>
+            <div id="profile_panel" class="header_panel" popover="auto">
+                <button class="profile_close" type="button" popovertarget="profile_panel" popovertargetaction="hide"
+                    aria-label="Close"><i class="fa-solid fa-x" aria-hidden="true"></i></button>
+
                 <div class="profile_header">
-                    <img class="profile_img" src="./img/Profile.png" alt="Profile" loading="lazy">
+                    <img class="profile_img" src="img/profile.webp" alt="Profile" loading="lazy">
                     <div class="profile_info">
-                        <span class="profile_name">Luke Musch</span>
-                        <span class="profile_email">lukemusch154@gmail.com</span>
+                        <span class="profile_name">Alfonzo Wilson</span>
+                        <span class="profile_email">alfonzo.wilson01@gmail.com</span>
                     </div>
                 </div>
                 <hr class="profile_divider">
@@ -186,9 +201,15 @@
         </div>
     </header>
 
+    <nav class="tabs" aria-label="Mobile nav">
+        <a href="./index.html" class="tabs_link" aria-current="page">Home</a>
+        <a href="./series.html" class="tabs_link">Series</a>
+        <a href="./contact.html" class="tabs_link">Contact</a>
+    </nav>
+
     <main>
         <section class="hero">
-            <img src="./img/screen.png" class="hero_img" alt="" />
+            <img src="img/hero-lupin.webp" class="hero_img" alt="Lupin" />
             <div class="hero_overlay"></div>
             <div class="hero_content">
                 <div class="hero_text">
@@ -208,10 +229,10 @@
                         sets out to avenge his
                         father for an injustice inflicted by a wealthy family.</p>
                 </div>
-                <div class="hero_buttons">
+                <div class="hero_btns">
                     <button class="hero_btn_watch" type="button"><i class="fa-solid fa-caret-right fa-lg"
                             aria-hidden="true"></i>Watch Now</button>
-                    <button class="hero_btn hero_btn_details" type="button">Details</button>
+                    <a class="hero_btn hero_btn_details" href="detail.html">Details</a>
                     <button class="hero_btn hero_btn_favorite" type="button" aria-label="Add to watchlist"><i
                             class="fa-regular fa-bookmark" aria-hidden="true"></i></button>
                 </div>
@@ -219,7 +240,7 @@
         </section>
 
         <section class="top_ten">
-            <h2 class="top_ten_title">Top 10 Series</h2>
+            <h2 class="series_title">Top 10 Series</h2>
 
             <div class="top_ten_slider">
                 <button class="slider_btn slider_btn_prev" type="button" aria-label="Scroll left" disabled>
@@ -230,7 +251,7 @@
                     <li class="top_ten_item">
                         <a class="series_card" href="detail.html">
                             <div class="series_card_poster">
-                                <img class="series_card_img" src="./img/Breaking_Bad.webp" alt="Breaking Bad"
+                                <img class="series_card_img" src="img/posters/breaking-bad.webp" alt="Breaking Bad"
                                     loading="lazy">
                                 <div class="series_card_overlay">
                                     <span class="series_card_rating">
@@ -239,20 +260,22 @@
                                     </span>
                                     <ul class="series_card_genres">
                                         <li class="series_card_genre">Crime</li>
-                                        <li class="series_card_genre">Drama</li>
+                                        <li class="series_card_genre">Thriller</li>
                                     </ul>
                                 </div>
                             </div>
-                            <h3 class="series_card_title">Breaking Bad</h3>
-                            <time class="series_card_date" datetime="2008">2008</time>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Breaking Bad</h3>
+                                <time class="series_card_date" datetime="2008">2008</time>
+                            </div>
                         </a>
                     </li>
 
                     <li class="top_ten_item">
                         <a class="series_card" href="detail.html">
                             <div class="series_card_poster">
-                                <img class="series_card_img" src="./img/Bandofbrothers.jpg" alt="Band of Brothers"
-                                    loading="lazy">
+                                <img class="series_card_img" src="img/posters/band-of-brothers.webp"
+                                    alt="Band of Brothers" loading="lazy">
                                 <div class="series_card_overlay">
                                     <span class="series_card_rating">
                                         <i class="fa-solid fa-star fa-xs series_card_icon_star"
@@ -264,15 +287,18 @@
                                     </ul>
                                 </div>
                             </div>
-                            <h3 class="series_card_title">Band of Brothers</h3>
-                            <time class="series_card_date" datetime="2001">2001</time>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Band of Brothers</h3>
+                                <time class="series_card_date" datetime="2001">2001</time>
+                            </div>
                         </a>
                     </li>
 
                     <li class="top_ten_item">
                         <a class="series_card" href="detail.html">
                             <div class="series_card_poster">
-                                <img class="series_card_img" src="./img/Chernobyl.jpg" alt="Chernobyl" loading="lazy">
+                                <img class="series_card_img" src="img/posters/chernobyl.webp" alt="Chernobyl"
+                                    loading="lazy">
                                 <div class="series_card_overlay">
                                     <span class="series_card_rating">
                                         <i class="fa-solid fa-star fa-xs series_card_icon_star"
@@ -284,36 +310,41 @@
                                     </ul>
                                 </div>
                             </div>
-                            <h3 class="series_card_title">Chernobyl</h3>
-                            <time class="series_card_date" datetime="2019">2019</time>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Chernobyl</h3>
+                                <time class="series_card_date" datetime="2019">2019</time>
+                            </div>
                         </a>
                     </li>
 
                     <li class="top_ten_item">
                         <a class="series_card" href="detail.html">
                             <div class="series_card_poster">
-                                <img class="series_card_img" src="./img/The_Wire.jpg" alt="The Wire" loading="lazy">
+                                <img class="series_card_img" src="img/posters/the-wire.webp" alt="The Wire"
+                                    loading="lazy">
                                 <div class="series_card_overlay">
                                     <span class="series_card_rating">
                                         <i class="fa-solid fa-star fa-xs series_card_icon_star"
                                             aria-hidden="true"></i>9.3
                                     </span>
                                     <ul class="series_card_genres">
-                                        <li class="series_card_genre">Drama</li>
                                         <li class="series_card_genre">Crime</li>
+                                        <li class="series_card_genre">Cop Drama</li>
                                     </ul>
                                 </div>
                             </div>
-                            <h3 class="series_card_title">The Wire</h3>
-                            <time class="series_card_date" datetime="2002">2002</time>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">The Wire</h3>
+                                <time class="series_card_date" datetime="2002">2002</time>
+                            </div>
                         </a>
                     </li>
 
                     <li class="top_ten_item">
                         <a class="series_card" href="detail.html">
                             <div class="series_card_poster">
-                                <img class="series_card_img" src="./img/Avatar.jpg" alt="Avatar: The Last Airbender"
-                                    loading="lazy">
+                                <img class="series_card_img" src="img/posters/avatar-the-last-airbender.webp"
+                                    alt="Avatar: The Last Airbender" loading="lazy">
                                 <div class="series_card_overlay">
                                     <span class="series_card_rating">
                                         <i class="fa-solid fa-star fa-xs series_card_icon_star"
@@ -325,15 +356,40 @@
                                     </ul>
                                 </div>
                             </div>
-                            <h3 class="series_card_title">Avatar: The Last Airbender</h3>
-                            <time class="series_card_date" datetime="2005">2005</time>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Avatar: The Last Airbender</h3>
+                                <time class="series_card_date" datetime="2005">2005</time>
+                            </div>
                         </a>
                     </li>
 
                     <li class="top_ten_item">
                         <a class="series_card" href="detail.html">
                             <div class="series_card_poster">
-                                <img class="series_card_img" src="./img/Game_of_Thrones.jpg" alt="Game of Thrones"
+                                <img class="series_card_img" src="img/posters/game-of-thrones.webp"
+                                    alt="Game of Thrones" loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>9.2
+                                    </span>
+                                    <ul class="series_card_genres">
+                                        <li class="series_card_genre">Fantasy</li>
+                                        <li class="series_card_genre">Action</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Game of Thrones</h3>
+                                <time class="series_card_date" datetime="2011">2011</time>
+                            </div>
+                        </a>
+                    </li>
+
+                    <li class="top_ten_item">
+                        <a class="series_card" href="detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/the-sopranos.webp" alt="The Sopranos"
                                     loading="lazy">
                                 <div class="series_card_overlay">
                                     <span class="series_card_rating">
@@ -341,40 +397,22 @@
                                             aria-hidden="true"></i>9.2
                                     </span>
                                     <ul class="series_card_genres">
-                                        <li class="series_card_genre">Action</li>
-                                        <li class="series_card_genre">Adventure</li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <h3 class="series_card_title">Game of Thrones</h3>
-                            <time class="series_card_date" datetime="2011">2011</time>
-                        </a>
-                    </li>
-
-                    <li class="top_ten_item">
-                        <a class="series_card" href="detail.html">
-                            <div class="series_card_poster">
-                                <img class="series_card_img" src="./img/Sopranos.jpg" alt="The Sopranos" loading="lazy">
-                                <div class="series_card_overlay">
-                                    <span class="series_card_rating">
-                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
-                                            aria-hidden="true"></i>9.2
-                                    </span>
-                                    <ul class="series_card_genres">
                                         <li class="series_card_genre">Crime</li>
-                                        <li class="series_card_genre">Drama</li>
+                                        <li class="series_card_genre">Thriller</li>
                                     </ul>
                                 </div>
                             </div>
-                            <h3 class="series_card_title">The Sopranos</h3>
-                            <time class="series_card_date" datetime="1999">1999</time>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">The Sopranos</h3>
+                                <time class="series_card_date" datetime="1999">1999</time>
+                            </div>
                         </a>
                     </li>
 
                     <li class="top_ten_item">
                         <a class="series_card" href="detail.html">
                             <div class="series_card_poster">
-                                <img class="series_card_img" src="./img/Fullmetalalchemist.jpg"
+                                <img class="series_card_img" src="img/posters/fullmetal-alchemist-brotherhood.webp"
                                     alt="Fullmetal Alchemist: Brotherhood" loading="lazy">
                                 <div class="series_card_overlay">
                                     <span class="series_card_rating">
@@ -382,40 +420,45 @@
                                             aria-hidden="true"></i>9.1
                                     </span>
                                     <ul class="series_card_genres">
-                                        <li class="series_card_genre">Animation</li>
-                                        <li class="series_card_genre">Action</li>
+                                        <li class="series_card_genre">Anime</li>
+                                        <li class="series_card_genre">Fantasy</li>
                                     </ul>
                                 </div>
                             </div>
-                            <h3 class="series_card_title">Fullmetal Alchemist: Brotherhood</h3>
-                            <time class="series_card_date" datetime="2009">2009</time>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Fullmetal Alchemist: Brotherhood</h3>
+                                <time class="series_card_date" datetime="2009">2009</time>
+                            </div>
                         </a>
                     </li>
 
                     <li class="top_ten_item">
                         <a class="series_card" href="detail.html">
                             <div class="series_card_poster">
-                                <img class="series_card_img" src="./img/AOT.jpg" alt="Attack on Titan" loading="lazy">
+                                <img class="series_card_img" src="img/posters/attack-on-titan.webp"
+                                    alt="Attack on Titan" loading="lazy">
                                 <div class="series_card_overlay">
                                     <span class="series_card_rating">
                                         <i class="fa-solid fa-star fa-xs series_card_icon_star"
                                             aria-hidden="true"></i>9.1
                                     </span>
                                     <ul class="series_card_genres">
-                                        <li class="series_card_genre">Animation</li>
+                                        <li class="series_card_genre">Anime</li>
                                         <li class="series_card_genre">Action</li>
                                     </ul>
                                 </div>
                             </div>
-                            <h3 class="series_card_title">Attack on Titan</h3>
-                            <time class="series_card_date" datetime="2013">2013</time>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Attack on Titan</h3>
+                                <time class="series_card_date" datetime="2013">2013</time>
+                            </div>
                         </a>
                     </li>
 
                     <li class="top_ten_item">
                         <a class="series_card" href="detail.html">
                             <div class="series_card_poster">
-                                <img class="series_card_img" src="./img/Rick_and_Morty.jpg" alt="Rick and Morty"
+                                <img class="series_card_img" src="img/posters/rick-and-morty.webp" alt="Rick and Morty"
                                     loading="lazy">
                                 <div class="series_card_overlay">
                                     <span class="series_card_rating">
@@ -423,13 +466,15 @@
                                             aria-hidden="true"></i>9.0
                                     </span>
                                     <ul class="series_card_genres">
-                                        <li class="series_card_genre">Animation</li>
+                                        <li class="series_card_genre">Sci-Fi</li>
                                         <li class="series_card_genre">Comedy</li>
                                     </ul>
                                 </div>
                             </div>
-                            <h3 class="series_card_title">Rick and Morty</h3>
-                            <time class="series_card_date" datetime="2013">2013</time>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Rick and Morty</h3>
+                                <time class="series_card_date" datetime="2013">2013</time>
+                            </div>
                         </a>
                     </li>
                 </ol>
@@ -441,18 +486,979 @@
             </div>
         </section>
 
-        <section>
+        <section class="row">
+            <h2 class="series_title">Trending Now</h2>
 
+            <div class="row_slider">
+                <button class="slider_btn slider_btn_prev" type="button" aria-label="Scroll left" disabled>
+                    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                </button>
 
+                <ul class="row_list">
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/a-knight-of-the-seven-kingdoms.webp"
+                                    alt="A Knight of the Seven Kingdoms" loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.8
+                                    </span>
+                                    <ul class="series_card_genres">
+                                        <li class="series_card_genre">Medieval</li>
+                                        <li class="series_card_genre">Chivalry</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">A Knight of the Seven Kingdoms</h3>
+                                <time class="series_card_date" datetime="2026">2026</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/black-clover.webp" alt="Black Clover"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.3
+                                    </span>
+                                    <ul class="series_card_genres">
+                                        <li class="series_card_genre">Anime</li>
+                                        <li class="series_card_genre">Fantasy</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Black Clover</h3>
+                                <time class="series_card_date" datetime="2017">2017</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/the-pitt.webp" alt="The Pitt"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.9
+                                    </span>
+                                    <ul class="series_card_genres">
+                                        <li class="series_card_genre">Drama</li>
+                                        <li class="series_card_genre">Thriller</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">The Pitt</h3>
+                                <time class="series_card_date" datetime="2025">2025</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/cyberpunk-edgerunners.webp"
+                                    alt="Cyberpunk: Edgerunners" loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.3
+                                    </span>
+                                    <ul class="series_card_genres">
+                                        <li class="series_card_genre">Sci-Fi</li>
+                                        <li class="series_card_genre">Cyberpunk</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Cyberpunk: Edgerunners</h3>
+                                <time class="series_card_date" datetime="2022">2022</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/mobland.webp" alt="MobLand"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.3
+                                    </span>
+                                    <ul class="series_card_genres">
+                                        <li class="series_card_genre">Thriller</li>
+                                        <li class="series_card_genre">Crime</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">MobLand</h3>
+                                <time class="series_card_date" datetime="2025">2025</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/the-apothecary-diaries.webp"
+                                    alt="The Apothecary Diaries" loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.6
+                                    </span>
+                                    <ul class="series_card_genres">
+                                        <li class="series_card_genre">Mystery</li>
+                                        <li class="series_card_genre">Drama</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">The Apothecary Diaries</h3>
+                                <time class="series_card_date" datetime="2023">2023</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/landman.webp" alt="Landman"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.2
+                                    </span>
+                                    <ul class="series_card_genres">
+                                        <li class="series_card_genre">Crime</li>
+                                        <li class="series_card_genre">Drama</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Landman</h3>
+                                <time class="series_card_date" datetime="2024">2024</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/jojo-steel-ball-run.webp"
+                                    alt="JoJo's Bizarre Adventure" loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.5
+                                    </span>
+                                    <ul class="series_card_genres">
+                                        <li class="series_card_genre">Adventure</li>
+                                        <li class="series_card_genre">Martial Arts</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">JoJo's Bizarre Adventure</h3>
+                                <time class="series_card_date" datetime="2012">2012</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/from.webp" alt="From" loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>7.7
+                                    </span>
+                                    <ul class="series_card_genres">
+                                        <li class="series_card_genre">Survival</li>
+                                        <li class="series_card_genre">Mystery Box</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">From</h3>
+                                <time class="series_card_date" datetime="2022">2022</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/frieren-beyond-journey's-end.webp"
+                                    alt="Frieren: Beyond Journey's End" loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.9
+                                    </span>
+                                    <ul class="series_card_genres">
+                                        <li class="series_card_genre">Epic</li>
+                                        <li class="series_card_genre">Fantasy</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Frieren: Beyond Journey's End</h3>
+                                <time class="series_card_date" datetime="2023">2023</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/slow-horses.webp" alt="Slow Horses"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.4
+                                    </span>
+                                    <ul class="series_card_genres">
+                                        <li class="series_card_genre">Dark Comedy</li>
+                                        <li class="series_card_genre">Spy</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Slow Horses</h3>
+                                <time class="series_card_date" datetime="2022">2022</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/bleach-thousand-year-blood-war.webp"
+                                    alt="Bleach: Thousand-Year Blood War" loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>9.0
+                                    </span>
+                                    <ul class="series_card_genres">
+                                        <li class="series_card_genre">Action epic</li>
+                                        <li class="series_card_genre">Adventure</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Bleach: Thousand-Year Blood War</h3>
+                                <time class="series_card_date" datetime="2022">2022</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/dexter-resurrection.webp"
+                                    alt="Dexter: Resurrection" loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>9.0
+                                    </span>
+                                    <ul class="series_card_genres">
+                                        <li class="series_card_genre">Thriller</li>
+                                        <li class="series_card_genre">Serial Killer</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Dexter: Resurrection</h3>
+                                <time class="series_card_date" datetime="2025">2025</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/blue-box.webp" alt="Blue Box"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.2
+                                    </span>
+                                    <ul class="series_card_genres">
+                                        <li class="series_card_genre">Sports Drama</li>
+                                        <li class="series_card_genre">Romance</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Blue Box</h3>
+                                <time class="series_card_date" datetime="2024">2024</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/visionquest.webp" alt="VisionQuest"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>7.8
+                                    </span>
+                                    <ul class="series_card_genres">
+                                        <li class="series_card_genre">Marvel</li>
+                                        <li class="series_card_genre">Superhero</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">VisionQuest</h3>
+                                <time class="series_card_date" datetime="2026">2026</time>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
 
-
+                <button class="slider_btn slider_btn_next" type="button" aria-label="Scroll right">
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                </button>
+            </div>
         </section>
 
+        <section class="new_series" aria-label="New series">
+            <div class="new_series_slider">
+                <button class="banner_btn slider_btn_prev new_series_btn" type="button" aria-label="Previous">
+                    <i class="fa-solid fa-angle-left new_series_btn_icon" aria-hidden="true"></i>
+                </button>
 
+                <ul class="new_series_list">
+                    <li class="new_series_item">
+                        <a class="new_series_link" href="detail.html">
+                            <img class="new_series_img" src="img/banner/cyberpunk-edgerunners.webp"
+                                alt="Cyberpunk Edgerunners, new season">
+                        </a>
+                    </li>
+                    <li class="new_series_item">
+                        <a class="new_series_link" href="detail.html">
+                            <img class="new_series_img" src="img/banner/dexter-resurrection.webp"
+                                alt="Dexter: Resurrection, new season" loading="lazy">
+                        </a>
+                    </li>
+                    <li class="new_series_item">
+                        <a class="new_series_link" href="detail.html">
+                            <img class="new_series_img" src="img/banner/visionquest.webp" alt="VisionQuest, new series"
+                                loading="lazy">
+                        </a>
+                    </li>
+                </ul>
+
+                <button class="banner_btn slider_btn_next new_series_btn" type="button" aria-label="Next">
+                    <i class="fa-solid fa-angle-right new_series_btn_icon" aria-hidden="true"></i>
+                </button>
+
+                <div class="new_series_dots">
+                    <button class="new_series_dot new_series_dot_active" type="button" aria-label="Slide 1"></button>
+                    <button class="new_series_dot" type="button" aria-label="Slide 2"></button>
+                    <button class="new_series_dot" type="button" aria-label="Slide 3"></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="row">
+            <h2 class="series_title">Comedy</h2>
+
+            <div class="row_slider">
+                <button class="slider_btn slider_btn_prev" type="button" aria-label="Scroll left" disabled>
+                    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                </button>
+
+                <ul class="row_list">
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/the-studio.webp" alt="The Studio"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.1
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">The Studio</h3>
+                                <time class="series_card_date" datetime="2025">2025</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/abbott-elementary.webp"
+                                    alt="Abbott Elementary" loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.2
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Abbott Elementary</h3>
+                                <time class="series_card_date" datetime="2021">2021</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/the-bear.webp" alt="The Bear"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.6
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">The Bear</h3>
+                                <time class="series_card_date" datetime="2022">2022</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/hacks.webp" alt="Hacks" loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.2
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Hacks</h3>
+                                <time class="series_card_date" datetime="2021">2021</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/friends.webp" alt="Friends"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.9
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Friends</h3>
+                                <time class="series_card_date" datetime="1994">1994</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/the-chair-company.webp"
+                                    alt="The Chair Company" loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>7.9
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">The Chair Company</h3>
+                                <time class="series_card_date" datetime="2025">2025</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/widow's-bay.webp" alt="Widow's Bay"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.2
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Widow's Bay</h3>
+                                <time class="series_card_date" datetime="2026">2026</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/only-murders-in-the-building.webp"
+                                    alt="Only Murders in the Building" loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.1
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Only Murders in the Building</h3>
+                                <time class="series_card_date" datetime="2021">2021</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/adults.webp" alt="Adults" loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>7.7
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Adults</h3>
+                                <time class="series_card_date" datetime="2025">2025</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/the-office.webp" alt="The Office"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>9.0
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">The Office</h3>
+                                <time class="series_card_date" datetime="2005">2005</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/shrinking.webp" alt="Shrinking"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.0
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Shrinking</h3>
+                                <time class="series_card_date" datetime="2023">2023</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/what-we-do-in-the-shadows.webp"
+                                    alt="What We Do in the Shadows" loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.6
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">What We Do in the Shadows</h3>
+                                <time class="series_card_date" datetime="2019">2019</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/ted-lasso.webp" alt="Ted Lasso"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.8
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Ted Lasso</h3>
+                                <time class="series_card_date" datetime="2020">2020</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/ghosts.webp" alt="Ghosts" loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>7.9
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Ghosts</h3>
+                                <time class="series_card_date" datetime="2021">2021</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/fleabag.webp" alt="Fleabag"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.7
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Fleabag</h3>
+                                <time class="series_card_date" datetime="2016">2016</time>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+
+                <button class="slider_btn slider_btn_next" type="button" aria-label="Scroll right">
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                </button>
+            </div>
+        </section>
+
+        <section class="row">
+            <h2 class="series_title">Anime</h2>
+
+            <div class="row_slider">
+                <button class="slider_btn slider_btn_prev" type="button" aria-label="Scroll left" disabled>
+                    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                </button>
+
+                <ul class="row_list">
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/hunter-x-hunter.webp"
+                                    alt="Hunter x Hunter" loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>9.0
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Hunter x Hunter</h3>
+                                <time class="series_card_date" datetime="2011">2011</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/one-piece.webp" alt="One Piece"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>9.0
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">One Piece</h3>
+                                <time class="series_card_date" datetime="1999">1999</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/death-note.webp" alt="Death Note"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.9
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Death Note</h3>
+                                <time class="series_card_date" datetime="2006">2006</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/cowboy-bebop.webp" alt="Cowboy Bebop"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.9
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Cowboy Bebop</h3>
+                                <time class="series_card_date" datetime="1998">1998</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/steins-gate.webp" alt="Steins;Gate"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.8
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Steins;Gate</h3>
+                                <time class="series_card_date" datetime="2011">2011</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/haikyuu.webp" alt="Haikyuu!!"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.7
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Haikyuu!!</h3>
+                                <time class="series_card_date" datetime="2014">2014</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/your-lie-in-april.webp"
+                                    alt="Your Lie in April" loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.5
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Your Lie in April</h3>
+                                <time class="series_card_date" datetime="2014">2014</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/mob-psycho-100.webp" alt="Mob Psycho 100"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.5
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Mob Psycho 100</h3>
+                                <time class="series_card_date" datetime="2016">2016</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/solo-leveling.webp" alt="Solo Leveling"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.5
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Solo Leveling</h3>
+                                <time class="series_card_date" datetime="2024">2024</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/violet-evergarden.webp"
+                                    alt="Violet Evergarden" loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.4
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Violet Evergarden</h3>
+                                <time class="series_card_date" datetime="2018">2018</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/dandadan.webp" alt="Dandadan"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.4
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Dandadan</h3>
+                                <time class="series_card_date" datetime="2024">2024</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/the-disastrous-life-of-saiki-k.webp"
+                                    alt="The Disastrous Life of Saiki K." loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.4
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">The Disastrous Life of Saiki K.</h3>
+                                <time class="series_card_date" datetime="2016">2016</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/spy-x-family.webp" alt="Spy x Family"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.3
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Spy x Family</h3>
+                                <time class="series_card_date" datetime="2022">2022</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/horimiya.webp" alt="Horimiya"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>8.1
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Horimiya</h3>
+                                <time class="series_card_date" datetime="2021">2021</time>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="row_item">
+                        <a class="series_card series_card_small" href="./detail.html">
+                            <div class="series_card_poster">
+                                <img class="series_card_img" src="img/posters/golden-time.webp" alt="Golden Time"
+                                    loading="lazy">
+                                <div class="series_card_overlay">
+                                    <span class="series_card_rating">
+                                        <i class="fa-solid fa-star fa-xs series_card_icon_star"
+                                            aria-hidden="true"></i>7.6
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="series_card_text">
+                                <h3 class="series_card_title">Golden Time</h3>
+                                <time class="series_card_date" datetime="2013">2013</time>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+
+                <button class="slider_btn slider_btn_next" type="button" aria-label="Scroll right">
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                </button>
+            </div>
+        </section>
     </main>
 
-    <footer>
+    <footer class="footer">
+        <div class="footer_container">
 
+            <div class="footer_text">
+                <span class="footer_line">© 2026 <span class="footer_title">SerialHub.</span></span>
+                <br class="footer_br">
+                <span class="footer_line">All rights reserved</span>
+            </div>
+
+            <nav class="footer_nav">
+                <a class="footer_link" href="#">Info</a>
+                <a class="footer_link" href="contact.html">Contact</a>
+                <a class="footer_link" href="#">Privacy Policy</a>
+                <a class="footer_link" href="#">Terms of Use</a>
+            </nav>
+        </div>
     </footer>
 </body>
 
