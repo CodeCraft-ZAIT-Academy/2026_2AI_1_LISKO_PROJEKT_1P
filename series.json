@@ -1,0 +1,1757 @@
+[
+  {
+    "name": "Friends",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 1994,
+    "seasons": 10,
+    "episodes": 236,
+    "imdb_rating": 8.9,
+    "image": "img/posters/friends.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "The Mentalist",
+    "genres": [
+      "Crime",
+      "Mystery"
+    ],
+    "year": 2008,
+    "seasons": 7,
+    "episodes": 151,
+    "imdb_rating": 8.2,
+    "image": "img/posters/the_mentalist.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Stranger Things",
+    "genres": [
+      "Sci-Fi",
+      "Horror"
+    ],
+    "year": 2016,
+    "seasons": 5,
+    "episodes": 42,
+    "imdb_rating": 8.6,
+    "image": "img/posters/stranger_things.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Attack on Titan",
+    "genres": [
+      "Anime",
+      "Fantasy"
+    ],
+    "year": 2013,
+    "seasons": 4,
+    "episodes": 94,
+    "imdb_rating": 9.1,
+    "image": "img/posters/attack-on-titan.webp",
+    "status": "Ended",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "Breaking Bad",
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "year": 2008,
+    "seasons": 5,
+    "episodes": 62,
+    "imdb_rating": 9.5,
+    "image": "img/posters/breaking-bad.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Bridgerton",
+    "genres": [
+      "Romance",
+      "Historical"
+    ],
+    "year": 2020,
+    "seasons": 4,
+    "episodes": 32,
+    "imdb_rating": 7.4,
+    "image": "img/posters/bridgerton.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "The Office",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 2005,
+    "seasons": 9,
+    "episodes": 201,
+    "imdb_rating": 9.0,
+    "image": "img/posters/the-office.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Dark",
+    "genres": [
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 2017,
+    "seasons": 3,
+    "episodes": 26,
+    "imdb_rating": 8.7,
+    "image": "img/posters/dark.webp",
+    "status": "Ended",
+    "country": "Germany",
+    "country_image": "img/country/germany.webp"
+  },
+  {
+    "name": "Game of Thrones",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "year": 2011,
+    "seasons": 8,
+    "episodes": 73,
+    "imdb_rating": 9.2,
+    "image": "img/posters/game-of-thrones.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Death Note",
+    "genres": [
+      "Anime",
+      "Thriller"
+    ],
+    "year": 2006,
+    "seasons": 1,
+    "episodes": 37,
+    "imdb_rating": 8.9,
+    "image": "img/posters/death-note.webp",
+    "status": "Ended",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "Sherlock",
+    "genres": [
+      "Mystery",
+      "Crime"
+    ],
+    "year": 2010,
+    "seasons": 4,
+    "episodes": 13,
+    "imdb_rating": 9.1,
+    "image": "img/posters/sherlock.webp",
+    "status": "Ended",
+    "country": "United Kingdom",
+    "country_image": "img/country/united_kingdom.webp"
+  },
+  {
+    "name": "Normal People",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "year": 2020,
+    "seasons": 1,
+    "episodes": 12,
+    "imdb_rating": 8.4,
+    "image": "img/posters/normal_people.jpg",
+    "status": "Ended",
+    "country": "Ireland",
+    "country_image": "img/country/ireland.webp"
+  },
+  {
+    "name": "The Boys",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "year": 2019,
+    "seasons": 5,
+    "episodes": 40,
+    "imdb_rating": 8.6,
+    "image": "img/posters/the_boys.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Brooklyn Nine-Nine",
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "year": 2013,
+    "seasons": 8,
+    "episodes": 153,
+    "imdb_rating": 8.4,
+    "image": "img/posters/brooklyn_nine_nine.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Buffy the Vampire Slayer",
+    "genres": [
+      "Fantasy",
+      "Action"
+    ],
+    "year": 1997,
+    "seasons": 7,
+    "episodes": 144,
+    "imdb_rating": 8.3,
+    "image": "img/posters/buffy_the_vampire_slayer.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Severance",
+    "genres": [
+      "Sci-Fi",
+      "Mystery"
+    ],
+    "year": 2022,
+    "seasons": 2,
+    "episodes": 19,
+    "imdb_rating": 8.7,
+    "image": "img/posters/severance.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Fullmetal Alchemist: Brotherhood",
+    "genres": [
+      "Anime",
+      "Adventure"
+    ],
+    "year": 2009,
+    "seasons": 1,
+    "episodes": 64,
+    "imdb_rating": 9.1,
+    "image": "img/posters/fullmetal-alchemist-brotherhood.webp",
+    "status": "Ended",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "Peaky Blinders",
+    "genres": [
+      "Crime",
+      "Historical"
+    ],
+    "year": 2013,
+    "seasons": 6,
+    "episodes": 36,
+    "imdb_rating": 8.7,
+    "image": "img/posters/peaky_blinders.webp",
+    "status": "Ended",
+    "country": "United Kingdom",
+    "country_image": "img/country/united_kingdom.webp"
+  },
+  {
+    "name": "Fleabag",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 2016,
+    "seasons": 2,
+    "episodes": 12,
+    "imdb_rating": 8.7,
+    "image": "img/posters/fleabag.webp",
+    "status": "Ended",
+    "country": "United Kingdom",
+    "country_image": "img/country/united_kingdom.webp"
+  },
+  {
+    "name": "The Last of Us",
+    "genres": [
+      "Horror",
+      "Adventure"
+    ],
+    "year": 2023,
+    "seasons": 2,
+    "episodes": 16,
+    "imdb_rating": 8.4,
+    "image": "img/posters/the_last_of_us.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "True Detective",
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "year": 2014,
+    "seasons": 4,
+    "episodes": 30,
+    "imdb_rating": 8.9,
+    "image": "img/posters/true_detective.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "A Discovery of Witches",
+    "genres": [
+      "Fantasy",
+      "Romance"
+    ],
+    "year": 2018,
+    "seasons": 3,
+    "episodes": 25,
+    "imdb_rating": 7.8,
+    "image": "img/posters/a_discovery_of_witches.webp",
+    "status": "Ended",
+    "country": "United Kingdom",
+    "country_image": "img/country/united_kingdom.webp"
+  },
+  {
+    "name": "Black Mirror",
+    "genres": [
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 2011,
+    "seasons": 7,
+    "episodes": 33,
+    "imdb_rating": 8.7,
+    "image": "img/posters/black_mirror.webp",
+    "status": "Ongoing",
+    "country": "United Kingdom",
+    "country_image": "img/country/united_kingdom.webp"
+  },
+  {
+    "name": "Cowboy Bebop",
+    "genres": [
+      "Anime",
+      "Sci-Fi"
+    ],
+    "year": 1998,
+    "seasons": 1,
+    "episodes": 26,
+    "imdb_rating": 8.9,
+    "image": "img/posters/cowboy-bebop.webp",
+    "status": "Ended",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "Ted Lasso",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 2020,
+    "seasons": 3,
+    "episodes": 34,
+    "imdb_rating": 8.8,
+    "image": "img/posters/ted-lasso.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Dexter",
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "year": 2006,
+    "seasons": 8,
+    "episodes": 96,
+    "imdb_rating": 8.6,
+    "image": "img/posters/dexter.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "The X-Files",
+    "genres": [
+      "Sci-Fi",
+      "Mystery"
+    ],
+    "year": 1993,
+    "seasons": 11,
+    "episodes": 218,
+    "imdb_rating": 8.6,
+    "image": "img/posters/the_x_files.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Shogun",
+    "genres": [
+      "Historical",
+      "Action"
+    ],
+    "year": 2024,
+    "seasons": 1,
+    "episodes": 10,
+    "imdb_rating": 8.6,
+    "image": "img/posters/shogun.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Gilmore Girls",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 2000,
+    "seasons": 7,
+    "episodes": 153,
+    "imdb_rating": 8.2,
+    "image": "img/posters/gilmore_girls.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Arcane",
+    "genres": [
+      "Fantasy",
+      "Action"
+    ],
+    "year": 2021,
+    "seasons": 2,
+    "episodes": 18,
+    "imdb_rating": 9.0,
+    "image": "img/posters/arcane.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Fargo",
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "year": 2014,
+    "seasons": 5,
+    "episodes": 51,
+    "imdb_rating": 8.9,
+    "image": "img/posters/fargo.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Frieren: Beyond Journey's End",
+    "genres": [
+      "Anime",
+      "Fantasy"
+    ],
+    "year": 2023,
+    "seasons": 1,
+    "episodes": 28,
+    "imdb_rating": 8.9,
+    "image": "img/posters/frieren-beyond-journey's-end.webp",
+    "status": "Ongoing",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "Better Call Saul",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "year": 2015,
+    "seasons": 6,
+    "episodes": 63,
+    "imdb_rating": 9.0,
+    "image": "img/posters/better_call_saul.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "3 Body Problem",
+    "genres": [
+      "Sci-Fi",
+      "Mystery"
+    ],
+    "year": 2024,
+    "seasons": 1,
+    "episodes": 8,
+    "imdb_rating": 7.5,
+    "image": "img/posters/3_body_problem.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "New Girl",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 2011,
+    "seasons": 7,
+    "episodes": 146,
+    "imdb_rating": 7.8,
+    "image": "img/posters/new_girl.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Vikings",
+    "genres": [
+      "Historical",
+      "Adventure"
+    ],
+    "year": 2013,
+    "seasons": 6,
+    "episodes": 89,
+    "imdb_rating": 8.5,
+    "image": "img/posters/vikings.webp",
+    "status": "Ended",
+    "country": "Canada",
+    "country_image": "img/country/canada.webp"
+  },
+  {
+    "name": "Jujutsu Kaisen",
+    "genres": [
+      "Anime",
+      "Action"
+    ],
+    "year": 2020,
+    "seasons": 3,
+    "episodes": 59,
+    "imdb_rating": 8.5,
+    "image": "img/posters/jujutsu_kaisen.webp",
+    "status": "Ongoing",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "Succession",
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "year": 2018,
+    "seasons": 4,
+    "episodes": 39,
+    "imdb_rating": 8.8,
+    "image": "img/posters/succession.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "24",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "year": 2001,
+    "seasons": 9,
+    "episodes": 204,
+    "imdb_rating": 8.4,
+    "image": "img/posters/24.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "The Bear",
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "year": 2022,
+    "seasons": 5,
+    "episodes": 46,
+    "imdb_rating": 8.5,
+    "image": "img/posters/the-bear.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Dr. House",
+    "genres": [
+      "Drama",
+      "Mystery"
+    ],
+    "year": 2004,
+    "seasons": 8,
+    "episodes": 177,
+    "imdb_rating": 8.7,
+    "image": "img/posters/dr_house.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "The Simpsons",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "year": 1989,
+    "seasons": 37,
+    "episodes": 800,
+    "imdb_rating": 8.7,
+    "image": "img/posters/the_simpsons.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Naruto",
+    "genres": [
+      "Anime",
+      "Action"
+    ],
+    "year": 2002,
+    "seasons": 5,
+    "episodes": 220,
+    "imdb_rating": 8.4,
+    "image": "img/posters/naruto.webp",
+    "status": "Ended",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "The Lord of the Rings: The Rings of Power",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "year": 2022,
+    "seasons": 2,
+    "episodes": 16,
+    "imdb_rating": 6.9,
+    "image": "img/posters/the_lord_of_the_rings_the_rings_of_power.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Suits",
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "year": 2011,
+    "seasons": 9,
+    "episodes": 134,
+    "imdb_rating": 8.4,
+    "image": "img/posters/suits.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Gravity Falls",
+    "genres": [
+      "Animation",
+      "Mystery"
+    ],
+    "year": 2012,
+    "seasons": 2,
+    "episodes": 40,
+    "imdb_rating": 8.9,
+    "image": "img/posters/gravity_falls.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Cobra Kai",
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "year": 2018,
+    "seasons": 6,
+    "episodes": 65,
+    "imdb_rating": 8.4,
+    "image": "img/posters/cobra_kai.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "The Big Bang Theory",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 2007,
+    "seasons": 12,
+    "episodes": 279,
+    "imdb_rating": 8.1,
+    "image": "img/posters/the_big_bang_theory.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "One Piece",
+    "genres": [
+      "Anime",
+      "Adventure"
+    ],
+    "year": 1999,
+    "seasons": 21,
+    "episodes": 1122,
+    "imdb_rating": 9.0,
+    "image": "img/posters/one_piece.webp",
+    "status": "Ongoing",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "Monk",
+    "genres": [
+      "Comedy",
+      "Mystery"
+    ],
+    "year": 2002,
+    "seasons": 8,
+    "episodes": 125,
+    "imdb_rating": 8.1,
+    "image": "img/posters/monk.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Futurama",
+    "genres": [
+      "Animation",
+      "Sci-Fi"
+    ],
+    "year": 1999,
+    "seasons": 12,
+    "episodes": 160,
+    "imdb_rating": 8.5,
+    "image": "img/posters/futurama.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "How I Met Your Mother",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 2005,
+    "seasons": 9,
+    "episodes": 208,
+    "imdb_rating": 8.3,
+    "image": "img/posters/how_I_met_your_mother.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Bleach",
+    "genres": [
+      "Anime",
+      "Action"
+    ],
+    "year": 2004,
+    "seasons": 16,
+    "episodes": 366,
+    "imdb_rating": 8.2,
+    "image": "img/posters/bleach.webp",
+    "status": "Ended",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "ALF",
+    "genres": [
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "year": 1986,
+    "seasons": 4,
+    "episodes": 102,
+    "imdb_rating": 7.4,
+    "image": "img/posters/alf.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Teen Titans",
+    "genres": [
+      "Animation",
+      "Action"
+    ],
+    "year": 2003,
+    "seasons": 5,
+    "episodes": 65,
+    "imdb_rating": 7.9,
+    "image": "img/posters/teen_titans.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Two and a Half Men",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 2003,
+    "seasons": 12,
+    "episodes": 262,
+    "imdb_rating": 7.1,
+    "image": "img/posters/two_and_a_half_men.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Hunter x Hunter",
+    "genres": [
+      "Anime",
+      "Adventure"
+    ],
+    "year": 2011,
+    "seasons": 1,
+    "episodes": 148,
+    "imdb_rating": 9.0,
+    "image": "img/posters/hunter_x_hunter.webp",
+    "status": "Ended",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "Henry Danger",
+    "genres": [
+      "Comedy",
+      "Action"
+    ],
+    "year": 2014,
+    "seasons": 5,
+    "episodes": 128,
+    "imdb_rating": 5.7,
+    "image": "img/posters/henry_danger.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Family Guy",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "year": 1999,
+    "seasons": 23,
+    "episodes": 430,
+    "imdb_rating": 8.1,
+    "image": "img/posters/family_guy.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Dragon Ball Z",
+    "genres": [
+      "Anime",
+      "Action"
+    ],
+    "year": 1989,
+    "seasons": 9,
+    "episodes": 291,
+    "imdb_rating": 8.8,
+    "image": "img/posters/dragon_ball_z.webp",
+    "status": "Ended",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "2 Broke Girls",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 2011,
+    "seasons": 6,
+    "episodes": 138,
+    "imdb_rating": 6.6,
+    "image": "img/posters/2_broke_girls.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Ben 10",
+    "genres": [
+      "Animation",
+      "Sci-Fi"
+    ],
+    "year": 2005,
+    "seasons": 4,
+    "episodes": 52,
+    "imdb_rating": 7.5,
+    "image": "img/posters/ben_10.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "South Park",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "year": 1997,
+    "seasons": 26,
+    "episodes": 328,
+    "imdb_rating": 8.7,
+    "image": "img/posters/south_park.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "My Hero Academia",
+    "genres": [
+      "Anime",
+      "Action"
+    ],
+    "year": 2016,
+    "seasons": 8,
+    "episodes": 170,
+    "imdb_rating": 8.2,
+    "image": "img/posters/my_hero_academia.webp",
+    "status": "Ended",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "The Thundermans",
+    "genres": [
+      "Comedy",
+      "Family"
+    ],
+    "year": 2013,
+    "seasons": 4,
+    "episodes": 103,
+    "imdb_rating": 5.8,
+    "image": "img/posters/the_thundermans.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Tokyo Ghoul",
+    "genres": [
+      "Anime",
+      "Horror"
+    ],
+    "year": 2014,
+    "seasons": 4,
+    "episodes": 48,
+    "imdb_rating": 7.7,
+    "image": "img/posters/tokyo_ghoul.webp",
+    "status": "Ended",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "American Dad!",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "year": 2005,
+    "seasons": 21,
+    "episodes": 370,
+    "imdb_rating": 7.4,
+    "image": "img/posters/american_dad.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Lost",
+    "genres": [
+      "Adventure",
+      "Mystery"
+    ],
+    "year": 2004,
+    "seasons": 6,
+    "episodes": 121,
+    "imdb_rating": 8.3,
+    "image": "img/posters/lost.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Demon Slayer: Kimetsu no Yaiba",
+    "genres": [
+      "Anime",
+      "Fantasy"
+    ],
+    "year": 2019,
+    "seasons": 4,
+    "episodes": 63,
+    "imdb_rating": 8.6,
+    "image": "img/posters/demon_slayer_kimetsu_no_yaiba.webp",
+    "status": "Ended",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "Modern Family",
+    "genres": [
+      "Comedy",
+      "Family"
+    ],
+    "year": 2009,
+    "seasons": 11,
+    "episodes": 250,
+    "imdb_rating": 8.5,
+    "image": "img/posters/modern_family.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Mr. Robot",
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "year": 2015,
+    "seasons": 4,
+    "episodes": 45,
+    "imdb_rating": 8.5,
+    "image": "img/posters/mr_robot.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Avatar: The Last Airbender",
+    "genres": [
+      "Animation",
+      "Fantasy"
+    ],
+    "year": 2005,
+    "seasons": 3,
+    "episodes": 61,
+    "imdb_rating": 9.3,
+    "image": "img/posters/avatar_the_last_airbender.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "The Walking Dead",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "year": 2010,
+    "seasons": 11,
+    "episodes": 177,
+    "imdb_rating": 8.1,
+    "image": "img/posters/the_walking_dead.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Parks and Recreation",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "year": 2009,
+    "seasons": 7,
+    "episodes": 125,
+    "imdb_rating": 8.6,
+    "image": "img/posters/parks_and_recreation.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Naruto: Shippuden",
+    "genres": [
+      "Anime",
+      "Action"
+    ],
+    "year": 2007,
+    "seasons": 21,
+    "episodes": 500,
+    "imdb_rating": 8.7,
+    "image": "img/posters/naruto_shippuden.webp",
+    "status": "Ended",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "Prison Break",
+    "genres": [
+      "Action",
+      "Crime"
+    ],
+    "year": 2005,
+    "seasons": 5,
+    "episodes": 90,
+    "imdb_rating": 8.3,
+    "image": "img/posters/prison_break.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Rick and Morty",
+    "genres": [
+      "Animation",
+      "Sci-Fi"
+    ],
+    "year": 2013,
+    "seasons": 8,
+    "episodes": 81,
+    "imdb_rating": 9.1,
+    "image": "img/posters/rick-and-morty.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "The Crown",
+    "genres": [
+      "Historical",
+      "Drama"
+    ],
+    "year": 2016,
+    "seasons": 6,
+    "episodes": 60,
+    "imdb_rating": 8.6,
+    "image": "img/posters/the_crown.webp",
+    "status": "Ended",
+    "country": "United Kingdom",
+    "country_image": "img/country/united_kingdom.webp"
+  },
+  {
+    "name": "One Punch Man",
+    "genres": [
+      "Anime",
+      "Comedy"
+    ],
+    "year": 2015,
+    "seasons": 3,
+    "episodes": 36,
+    "imdb_rating": 8.7,
+    "image": "img/posters/one_punch_man.webp",
+    "status": "Ongoing",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "Supernatural",
+    "genres": [
+      "Fantasy",
+      "Horror"
+    ],
+    "year": 2005,
+    "seasons": 15,
+    "episodes": 327,
+    "imdb_rating": 8.4,
+    "image": "img/posters/supernatural.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Seinfeld",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 1989,
+    "seasons": 9,
+    "episodes": 180,
+    "imdb_rating": 8.9,
+    "image": "img/posters/seinfeld.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "The Mandalorian",
+    "genres": [
+      "Sci-Fi",
+      "Adventure"
+    ],
+    "year": 2019,
+    "seasons": 3,
+    "episodes": 24,
+    "imdb_rating": 8.6,
+    "image": "img/posters/the_mandalorian.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Vinland Saga",
+    "genres": [
+      "Anime",
+      "Historical"
+    ],
+    "year": 2019,
+    "seasons": 2,
+    "episodes": 48,
+    "imdb_rating": 8.8,
+    "image": "img/posters/vinland_saga.webp",
+    "status": "Ongoing",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "House of the Dragon",
+    "genres": [
+      "Fantasy",
+      "Drama"
+    ],
+    "year": 2022,
+    "seasons": 2,
+    "episodes": 18,
+    "imdb_rating": 8.4,
+    "image": "img/posters/house_of_the_dragon.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Malcolm in the Middle",
+    "genres": [
+      "Comedy",
+      "Family"
+    ],
+    "year": 2000,
+    "seasons": 7,
+    "episodes": 151,
+    "imdb_rating": 8.2,
+    "image": "img/posters/malcolm_in_the_middle.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Chernobyl",
+    "genres": [
+      "Historical",
+      "Thriller"
+    ],
+    "year": 2019,
+    "seasons": 1,
+    "episodes": 5,
+    "imdb_rating": 9.3,
+    "image": "img/posters/chernobyl.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "SpongeBob SquarePants",
+    "genres": [
+      "Animation",
+      "Comedy"
+    ],
+    "year": 1999,
+    "seasons": 15,
+    "episodes": 310,
+    "imdb_rating": 8.2,
+    "image": "img/posters/spongeBob_squarePants.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Ozark",
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "year": 2017,
+    "seasons": 4,
+    "episodes": 44,
+    "imdb_rating": 8.5,
+    "image": "img/posters/ozark.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Steins;Gate",
+    "genres": [
+      "Anime",
+      "Sci-Fi"
+    ],
+    "year": 2011,
+    "seasons": 1,
+    "episodes": 24,
+    "imdb_rating": 8.8,
+    "image": "img/posters/steins-gate.webp",
+    "status": "Ended",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "The Witcher",
+    "genres": [
+      "Fantasy",
+      "Action"
+    ],
+    "year": 2019,
+    "seasons": 4,
+    "episodes": 32,
+    "imdb_rating": 8.0,
+    "image": "img/posters/the_witcher.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Code Geass",
+    "genres": [
+      "Anime",
+      "Sci-Fi"
+    ],
+    "year": 2006,
+    "seasons": 2,
+    "episodes": 50,
+    "imdb_rating": 8.7,
+    "image": "img/posters/code_geass.webp",
+    "status": "Ended",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "The Queen's Gambit",
+    "genres": [
+      "Drama",
+      "Historical"
+    ],
+    "year": 2020,
+    "seasons": 1,
+    "episodes": 7,
+    "imdb_rating": 8.5,
+    "image": "img/posters/the_queen_s_gambit.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "iCarly",
+    "genres": [
+      "Comedy",
+      "Family"
+    ],
+    "year": 2007,
+    "seasons": 6,
+    "episodes": 97,
+    "imdb_rating": 6.7,
+    "image": "img/posters/iCarly.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Westworld",
+    "genres": [
+      "Sci-Fi",
+      "Mystery"
+    ],
+    "year": 2016,
+    "seasons": 4,
+    "episodes": 36,
+    "imdb_rating": 8.4,
+    "image": "img/posters/westworld.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Mob Psycho 100",
+    "genres": [
+      "Anime",
+      "Comedy"
+    ],
+    "year": 2016,
+    "seasons": 3,
+    "episodes": 37,
+    "imdb_rating": 8.6,
+    "image": "img/posters/mob-psycho-100.webp",
+    "status": "Ended",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "Bones",
+    "genres": [
+      "Crime",
+      "Mystery"
+    ],
+    "year": 2005,
+    "seasons": 12,
+    "episodes": 246,
+    "imdb_rating": 7.8,
+    "image": "img/posters/bones.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Adventure Time",
+    "genres": [
+      "Animation",
+      "Fantasy"
+    ],
+    "year": 2010,
+    "seasons": 10,
+    "episodes": 283,
+    "imdb_rating": 8.6,
+    "image": "img/posters/adventure_time.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "The Sopranos",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "year": 1999,
+    "seasons": 6,
+    "episodes": 86,
+    "imdb_rating": 9.2,
+    "image": "img/posters/the-sopranos.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Spy x Family",
+    "genres": [
+      "Anime",
+      "Comedy"
+    ],
+    "year": 2022,
+    "seasons": 3,
+    "episodes": 45,
+    "imdb_rating": 8.3,
+    "image": "img/posters/spy-x-family.webp",
+    "status": "Ongoing",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "Doctor Who",
+    "genres": [
+      "Sci-Fi",
+      "Adventure"
+    ],
+    "year": 2005,
+    "seasons": 15,
+    "episodes": 185,
+    "imdb_rating": 8.5,
+    "image": "img/posters/doctor_who.webp",
+    "status": "Ongoing",
+    "country": "United Kingdom",
+    "country_image": "img/country/united_kingdom.webp"
+  },
+  {
+    "name": "Mindhunter",
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
+    "year": 2017,
+    "seasons": 2,
+    "episodes": 19,
+    "imdb_rating": 8.6,
+    "image": "img/posters/mindhunter.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Phineas and Ferb",
+    "genres": [
+      "Animation",
+      "Family"
+    ],
+    "year": 2007,
+    "seasons": 5,
+    "episodes": 222,
+    "imdb_rating": 8.1,
+    "image": "img/posters/phineas_and_ferb.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Fallout",
+    "genres": [
+      "Sci-Fi",
+      "Action"
+    ],
+    "year": 2024,
+    "seasons": 2,
+    "episodes": 16,
+    "imdb_rating": 8.3,
+    "image": "img/posters/fallout.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Community",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "year": 2009,
+    "seasons": 6,
+    "episodes": 110,
+    "imdb_rating": 8.5,
+    "image": "img/posters/community.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Chainsaw Man",
+    "genres": [
+      "Anime",
+      "Action"
+    ],
+    "year": 2022,
+    "seasons": 1,
+    "episodes": 12,
+    "imdb_rating": 8.4,
+    "image": "img/posters/chainsaw_man.webp",
+    "status": "Ongoing",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "The Good Place",
+    "genres": [
+      "Comedy",
+      "Fantasy"
+    ],
+    "year": 2016,
+    "seasons": 4,
+    "episodes": 53,
+    "imdb_rating": 8.2,
+    "image": "img/posters/the_good_place.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "BoJack Horseman",
+    "genres": [
+      "Animation",
+      "Drama"
+    ],
+    "year": 2014,
+    "seasons": 6,
+    "episodes": 77,
+    "imdb_rating": 8.8,
+    "image": "img/posters/boJack_horseman.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Daredevil",
+    "genres": [
+      "Action",
+      "Crime"
+    ],
+    "year": 2015,
+    "seasons": 3,
+    "episodes": 39,
+    "imdb_rating": 8.6,
+    "image": "img/posters/daredevil.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Drake & Josh",
+    "genres": [
+      "Comedy",
+      "Family"
+    ],
+    "year": 2004,
+    "seasons": 4,
+    "episodes": 56,
+    "imdb_rating": 7.8,
+    "image": "img/posters/drake_&_josh.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Neon Genesis Evangelion",
+    "genres": [
+      "Anime",
+      "Sci-Fi"
+    ],
+    "year": 1995,
+    "seasons": 1,
+    "episodes": 26,
+    "imdb_rating": 8.5,
+    "image": "img/posters/neon_genesis_evangelion.webp",
+    "status": "Ended",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "Silo",
+    "genres": [
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "year": 2023,
+    "seasons": 2,
+    "episodes": 20,
+    "imdb_rating": 8.1,
+    "image": "img/posters/silo.webp",
+    "status": "Ongoing",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "White Collar",
+    "genres": [
+      "Crime",
+      "Mystery"
+    ],
+    "year": 2009,
+    "seasons": 6,
+    "episodes": 81,
+    "imdb_rating": 8.2,
+    "image": "img/posters/white_collar.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Regular Show",
+    "genres": [
+      "Animation",
+      "Adventure"
+    ],
+    "year": 2010,
+    "seasons": 8,
+    "episodes": 244,
+    "imdb_rating": 8.6,
+    "image": "img/posters/regular_show.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Narcos",
+    "genres": [
+      "Crime",
+      "Historical"
+    ],
+    "year": 2015,
+    "seasons": 3,
+    "episodes": 30,
+    "imdb_rating": 8.7,
+    "image": "img/posters/narcos.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Victorious",
+    "genres": [
+      "Comedy",
+      "Family"
+    ],
+    "year": 2010,
+    "seasons": 4,
+    "episodes": 57,
+    "imdb_rating": 7.0,
+    "image": "img/posters/victorious.webp",
+    "status": "Ended",
+    "country": "United States",
+    "country_image": "img/country/united_states.webp"
+  },
+  {
+    "name": "Haikyuu!!",
+    "genres": [
+      "Anime",
+      "Sports"
+    ],
+    "year": 2014,
+    "seasons": 4,
+    "episodes": 85,
+    "imdb_rating": 8.7,
+    "image": "img/posters/haikyuu.webp",
+    "status": "Ended",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  },
+  {
+    "name": "Kuroko's Basketball",
+    "genres": [
+      "Anime",
+      "Sports"
+    ],
+    "year": 2012,
+    "seasons": 3,
+    "episodes": 75,
+    "imdb_rating": 8.2,
+    "image": "img/posters/kuroko_s_basketball.webp",
+    "status": "Ended",
+    "country": "Japan",
+    "country_image": "img/country/japan.webp"
+  }
+]

@@ -3,10 +3,10 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="series.css"/>
+    <link rel="stylesheet" href="series.css" />
     <link rel="icon" href="img/icon.png">
     <title>SerialHub</title>
 
@@ -36,8 +36,8 @@
         <div class="input_container" id="search_box">
             <i class="fa-solid fa-magnifying-glass input_icon_search" aria-hidden="true"></i>
 
-            <input class="search_bar" type="text" placeholder="Search shows, genres, cast..."
-                aria-label="Search shows, genres, cast" />
+            <input class="search_bar" type="text" placeholder="Search shows, genres..."
+                aria-label="Search shows, genres" />
 
             <button class="btn_clear" type="button" aria-label="Clear search">
                 <i class="fa-solid fa-xmark fa-lg" aria-hidden="true"></i>
@@ -65,7 +65,7 @@
                     <span class="notifications_count">2</span>
                     <button class="notifications_mark" type="button">Mark all read</button>
                     <button class="notifications_close" type="button" popovertarget="notifications_panel"
-                        popovertargetaction="hide" aria-label="Close"><i class="fa-solid fa-x"
+                        popovertargetaction="hide" aria-label="Close"><i class="fa-solid fa-x fa-lg"
                             aria-hidden="true"></i></button>
                 </div>
                 <ul class="notifications_list">
@@ -203,13 +203,180 @@
     </header>
 
     <nav class="tabs" aria-label="Mobile nav">
-        <a href="./index.html" class="tabs_link" aria-current="page">Home</a>
-        <a href="./series.html" class="tabs_link">Series</a>
+        <a href="./index.html" class="tabs_link">Home</a>
+        <a href="./series.html" class="tabs_link" aria-current="page">Series</a>
         <a href="./contact.html" class="tabs_link">Contact</a>
     </nav>
 
     <main>
-       
+        <section class="series_toolbar">
+            <nav class="series_sort">
+                <button class="sort_btn sort_btn_active" type="button" data-sort="rating"><i
+                        class="fa-solid fa-arrow-trend-up fa-xs sort_btn_icon"></i>Top Rated</button>
+                <button class="sort_btn" type="button" data-sort="newest"><i class="fa-regular fa-clock fa-xs sort_btn_icon"></i>Newest
+                    First</button>
+                <button class="sort_btn" type="button" data-sort="oldest"><i
+                        class="fa-solid fa-arrow-up-short-wide fa-xs sort_btn_icon"></i>Oldest First</button>
+                <button class="sort_btn" type="button" data-sort="az"><i class="fa-solid fa-up-down fa-xs sort_btn_icon"></i>A -
+                    Z</button>
+            </nav>
+
+            <nav class="series_filter">
+                <button class="filters_btn" type="button" popovertarget="filters_popover">Filters<i
+                        class="fa-solid fa-chevron-down fa-xs filters_btn_icon"></i></button>
+            </nav>
+
+            <nav class="series_filter_clear">
+                <button class="filters_clear_btn" type="button"><i
+                        class="fa-solid fa-arrow-rotate-right fa-xs filters_clear_btn_icon"></i>Clear Filters</button>
+            </nav>
+
+            <div id="filters_popover" class="filters_popover" popover="auto">
+                <div class="filters_header">
+                    <span class="filters_title">Filter Series</span>
+                    <button class="filters_close" type="button" popovertargetaction="hide"
+                        popovertarget="filters_popover"><i class="fa-solid fa-x" aria-hidden="true"></i></button>
+                </div>
+
+                <hr class="popover_divider">
+
+                <div class="filters_group">
+
+                    <div class="filters_group_dropdowns">
+
+                        <div class="filters_field">
+                            <label class="filters_label">Year of Publication</label>
+                            <button class="filters_year_btn" type="button" data-filter="year">
+                                <span class="selected_year">-</span>
+                                <i class="fa-solid fa-chevron-down fa-xs filters_btn_icon"></i>
+                            </button>
+                        </div>
+
+                        <div class="filters_field">
+                            <label class="filters_label">Genre</label>
+                            <button class="filters_genre_btn" type="button" data-filter="genre">
+                                <span class="selected_genre">-</span>
+                                <i class="fa-solid fa-chevron-down fa-xs filters_btn_icon"></i>
+                            </button>
+                        </div>
+
+                        <div class="filters_field">
+                            <label class="filters_label">Country</label>
+                            <button class="filters_country_btn" type="button" data-filter="country">
+                                <span class="selected_country">-</span>
+                                <i class="fa-solid fa-chevron-down fa-xs filters_btn_icon"></i>
+                            </button>
+                        </div>
+
+                        <div class="filters_field">
+                            <label class="filters_label">Status</label>
+                            <button class="filters_status_btn" type="button" data-filter="status">
+                                <span class="selected_status">-</span>
+                                <i class="fa-solid fa-chevron-down fa-xs filters_btn_icon"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="filters_group_letters">
+                        <span class="filters_label">First Letter</span>
+
+                        <ul class="filters_chips">
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn filter_chip_btn_active">#</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">a</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">b</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">c</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">d</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">e</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">f</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">g</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">h</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">i</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">j</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">k</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">l</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">m</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">n</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">o</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">p</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">q</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">r</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">s</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">t</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">u</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">v</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">w</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">x</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">y</button>
+                            </li>
+                            <li class="filter_chip">
+                                <button type="button" class="filter_chip_btn">z</button>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <hr class="popover_divider">
+
+                <div class="filters_submit">
+                    <button class="filters_submit_btn" type="button" popovertargetaction="hide"
+                        popovertarget="filters_popover">Show results</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="series_grid">
+        </section>
     </main>
 
     <footer class="footer">

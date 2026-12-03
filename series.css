@@ -1,0 +1,456 @@
+:root {
+    --bg-surface: #18181B;
+    --bg-surface-glass: rgba(24, 24, 27, 0.72);
+    --bg-surface-elevated: #222226;
+    --bg-input: rgba(14, 14, 17, 0.85);
+    --glass-subtle: rgba(255, 255, 255, 0.04);
+    /* not using*/
+    --glass-hover: rgba(255, 255, 255, 0.08);
+    --glass-active: rgba(255, 255, 255, 0.12);
+    /* not using*/
+    --accent-primary: #3366FF;
+    --accent-primary-hover: #2552DB;
+    --accent-primary-soft: rgba(51, 102, 255, 0.18);
+    /* not using*/
+    --accent-bright: #5B8DEF;
+    --accent-bright-soft: rgba(91, 141, 239, 0.75);
+    --text-main: #F4F4F5;
+    --text-bright: #FFFFFF;
+    --text-secondary: #E4E4E7;
+    --text-muted: #A1A1AA;
+    --border-subtle: rgba(255, 255, 255, 0.08);
+    --border-medium: rgba(255, 255, 255, 0.16);
+    --border-input: #27272A;
+    --border-default: #3F3F46;
+    /* not using*/
+    --shadow-elevated: 0 8px 32px rgba(0, 0, 0, 0.65);
+    --shadow-inset: inset 2px 5px 10px rgba(0, 0, 0, 0.5);
+    --shadow-inset-light: inset 2px 5px 10px rgba(0, 0, 0, 0.25);
+    /* not using*/
+    --scrollbar-thumb: #2E2E33;
+    --scrollbar-thumb-hover: #3F3F46;
+}
+
+/* Filters */
+.series_toolbar {
+    width: min(1300px, 100% - 60px);
+    display: flex;
+    margin: 30px auto 0;
+    justify-content: center;
+    gap: 10px;
+}
+
+.series_sort,
+.series_filter,
+.series_filter_clear {
+    display: inline-flex;
+    background-color: var(--bg-surface-glass);
+    border: 2px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 5px;
+    gap: 5px;
+}
+
+.sort_btn,
+.filters_btn,
+.filters_clear_btn {
+    background-color: transparent;
+    border-radius: 8px;
+    border: none;
+    color: var(--text-muted);
+    font-size: 14px;
+    font-family: inherit;
+    font-weight: 400;
+    padding: 3px 7px;
+    cursor: pointer;
+    transition: background-color 0.4s ease, color 0.3s ease;
+}
+
+.sort_btn:hover,
+.filters_clear_btn:hover,
+.filters_btn:hover {
+    color: var(--text-secondary);
+}
+
+.filters_clear_btn_active {
+    background-color: var(--accent-primary);
+    color: var(--text-bright);
+}
+
+.sort_btn_icon,
+.filters_clear_btn_icon {
+    margin-right: 3px;
+}
+
+.filters_btn_icon {
+    margin-inline-end: auto;
+    margin-left: 3px;
+}
+
+.sort_btn_active {
+    background-color: var(--accent-primary);
+    color: var(--text-bright);
+}
+
+.filters_popover {
+    width: min(640px, calc(100vw - 30px));
+    max-width: calc(100vw - 30px);
+    inset: auto;
+    top: calc(anchor(top) + 108px);
+    right: calc(anchor(left) + 200px);
+    position: fixed;
+    background-color: var(--bg-surface);
+    border: none;
+    border-radius: 10px;
+    color: var(--text-main);
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+    box-shadow: var(--shadow-elevated);
+    position-anchor: --header-actions;
+}
+
+.filters_popover::backdrop {
+    background-color: rgba(0, 0, 0, 0, 5);
+}
+
+.filters_header {
+    display: flex;
+    padding: 15px;
+}
+
+.filters_title {
+    color: var(--text-main);
+    font-size: 18px;
+    font-family: inherit;
+    font-weight: 500;
+}
+
+.filters_close {
+    background-color: transparent;
+    border: none;
+    color: var(--text-muted);
+    margin-inline-start: auto;
+    cursor: pointer;
+}
+
+.filters_close:hover {
+    color: var(--text-secondary);
+}
+
+.popover_divider {
+    border: 1px solid var(--border-subtle);
+    margin: 0;
+    padding: 0;
+}
+
+.filters_group {
+    display: flex;
+    padding: 10px;
+    gap: 20px;
+}
+
+.filters_group_dropdowns {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    flex: 1;
+    margin-left: 10px;
+    gap: 18px 15px;
+}
+
+.filters_group_letters {}
+
+.filters_label {
+    display: flex;
+    color: var(--text-muted);
+    font-size: 15px;
+    font-family: inherit;
+    font-weight: 600;
+    margin-left: 5px;
+}
+
+.filters_chips {
+    display: grid;
+    grid-template-columns: repeat(8, minmax(36px, 1fr));
+    margin: 3px 0 0 5px;
+    padding: 0;
+    list-style: none;
+}
+
+.filter_chip {
+    margin: 0;
+    padding: 0;
+}
+
+.filter_chip_btn {
+    width: 70%;
+    display: grid;
+    aspect-ratio: 1;
+    background-color: transparent;
+    border: none;
+    border-radius: 8px;
+    color: var(--text-muted);
+    font-size: 15px;
+    font-family: inherit;
+    font-weight: 550;
+    text-align: center;
+    align-items: center;
+    text-transform: uppercase;
+}
+
+.filter_chip_btn:hover {
+    color: var(--text-secondary);
+    cursor: pointer;
+}
+
+.filter_chip_btn_active {
+    background-color: var(--accent-primary);
+    color: var(--text-bright);
+}
+
+.filters_field {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.filters_list {
+    width: 80%;
+    max-height: 200px;
+    position: absolute;
+    top: 100%;
+    left: 3px;
+    background-color: var(--bg-surface-elevated);
+    border: 1px solid var(--border-medium);
+    border-radius: 6px;
+    margin: 4px 0 0;
+    padding: 4px;
+    box-shadow: var(--shadow-elevated);
+    z-index: 10;
+    overflow-y: auto;
+    list-style: none;
+}
+
+.filters_list::-webkit-scrollbar {
+    width: 5px;
+}
+
+.filters_list::-webkit-scrollbar-thumb {
+    background-color: var(--scrollbar-thumb);
+    border-radius: 3px;
+}
+
+.filters_list::-webkit-scrollbar-thumb:hover {
+    background-color: var(--scrollbar-thumb-hover);
+}
+
+.filters_option {
+    width: 100%;
+    border: none;
+    border-radius: 4px;
+    background: transparent;
+    color: var(--text-secondary);
+    font-size: 14px;
+    font-family: inherit;
+    text-align: left;
+    padding: 6px 8px;
+    cursor: pointer;
+}
+
+.filters_option:hover {
+    background-color: var(--glass-hover);
+    color: var(--text-bright);
+}
+
+.series_sentinel {
+    height: 1px;
+}
+
+.series_empty {
+    grid-column: 1 / -1;
+    color: var(--text-muted);
+    text-align: center;
+}
+
+.filters_year_btn,
+.filters_genre_btn,
+.filters_country_btn,
+.filters_status_btn {
+    width: 80%;
+    height: 40px;
+    background-color: var(--bg-input);
+    border: var(--border-input);
+    border-radius: 4px;
+    color: var(--text-secondary);
+    margin: 0;
+    margin-left: 3px;
+    padding: 3px;
+    align-items: center;
+    justify-content: center;
+}
+
+.filters_year_btn:hover,
+.filters_genre_btn:hover,
+.filters_country_btn:hover,
+.filters_status_btn:hover {
+    background-color: var(--bg-surface-elevated);
+    border: var(--border-medium);
+}
+
+.selected_year,
+.selected_genre,
+.selected_country,
+.selected_status {
+    font-size: 14px;
+    font-family: inherit;
+    font-weight: 500;
+}
+
+.filters_submit {
+    display: flex;
+    justify-content: end;
+    padding: 10px;
+}
+
+.filters_submit_btn {
+    background-color: var(--accent-primary);
+    border: none;
+    border-radius: 8px;
+    color: var(--text-bright);
+    font-size: 14px;
+    font-family: inherit;
+    font-weight: 500;
+    padding: 4px 8px;
+    margin-right: 5px;
+}
+
+.filters_submit_btn:hover {
+    background-color: var(--accent-primary-hover);
+}
+
+/* Serials */
+.series_grid {
+    width: min(1300px, 100% - 60px);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(550px, 1fr));
+    margin: 25px auto 0;
+    gap: 15px;
+}
+
+.series_card {
+    width: 100%;
+    display: flex;
+    background-color: var(--bg-surface);
+    border: 1.7px solid var(--border-subtle);
+    border-radius: 8px;
+    margin: 0;
+    padding: 5px;
+    align-items: center;
+    list-style: none;
+    gap: 15px;
+    transition: border-radius 0.25s ease, transform 0.25s ease, background-color 0.25s ease;
+}
+
+.series_card:hover {
+    background-color: var(--bg-surface-elevated);
+    border-color: var(--accent-bright-soft);
+    transform: translateY(-2px);
+}
+
+.series_poster {}
+
+.series_img {
+    height: 205px;
+    display: block;
+    aspect-ratio: 2/3;
+    border-radius: 4px;
+    object-fit: cover;
+    backface-visibility: hidden;
+    flex-shrink: 0;
+}
+
+.series_info {
+    width: 100%;
+    display: inline-block;
+    align-content: center;
+}
+
+.series_top {
+    display: grid;
+    grid-row: 1fr;
+}
+
+.series_title {
+    color: var(--text-main);
+    font-size: 25px;
+    font-family: inherit;
+    font-weight: 700;
+    margin: 0;
+}
+
+.series_seasons,
+.series_episodes {
+    color: var(--text-muted);
+    font-size: 15px;
+    font-family: inherit;
+    font-weight: 500;
+    margin-top: 2px;
+    margin-left: 2px;
+}
+
+.series_seasons::before,
+.series_episodes::before {
+    content: "•";
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-right: 3px;
+}
+
+
+.series_meta {
+    display: flex;
+    margin-top: 2px;
+    margin-left: 4px;
+    gap: 13px;
+}
+
+.series_date {
+    color: var(--text-secondary);
+    font-size: 14.5px;
+    font-family: inherit;
+    font-weight: 500;
+}
+
+.series_genre {
+    color: var(--text-secondary);
+    font-size: 14px;
+    font-family: inherit;
+    font-weight: 500;
+}
+
+.series_rating {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    position: relative;
+    margin-right: 10px;
+    flex-shrink: 0;
+    place-items: center;
+}
+
+.series_rating::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: conic-gradient(var(--accent-primary), var(--accent-bright) calc(var(--rating) * 1%), rgba(255, 255, 255, 0.12) 0);
+    mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px));
+    border-radius: 50%;
+}
+
+.rating_value {
+    color: var(--text-main);
+    font-size: 15px;
+    font-family: inherit;
+    font-weight: 500;
+}

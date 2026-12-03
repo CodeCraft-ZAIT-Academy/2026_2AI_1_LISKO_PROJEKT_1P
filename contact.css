@@ -1,0 +1,101 @@
+:root {
+    --bg-body: #101012;
+    --bg-surface: #18181B;
+    --bg-surface-glass: rgba(24, 24, 27, 0.72);
+    --bg-surface-elevated: #222226;
+    --bg-input: rgba(14, 14, 17, 0.85);
+    --bg-footer: rgba(12, 12, 15, 0.6);
+    --bg-overlay: rgba(16, 16, 18, 0.6);
+    --bg-badge-dark: rgba(0, 0, 0, 0.45);
+    --bg-badge-solid: rgba(0, 0, 0, 0.88);
+    --glass-subtle: rgba(255, 255, 255, 0.04);
+    --glass-hover: rgba(255, 255, 255, 0.08);
+    --glass-active: rgba(255, 255, 255, 0.12);
+    --accent-primary: #3366FF;
+    --accent-primary-hover: #2552DB;
+    --accent-primary-soft: rgba(51, 102, 255, 0.18);
+    --accent-bright: #5B8DEF;
+    --accent-bright-soft: rgba(91, 141, 239, 0.75);
+    --text-main: #F4F4F5;
+    --text-bright: #FFFFFF;
+    --text-secondary: #E4E4E7;
+    --text-muted: #A1A1AA;
+    --border-subtle: rgba(255, 255, 255, 0.08);
+    --border-medium: rgba(255, 255, 255, 0.16);
+    --border-input: #27272A;
+    --border-default: #3F3F46;
+    --shadow-elevated: 0 8px 32px rgba(0, 0, 0, 0.65);
+    --shadow-inset: inset 2px 5px 10px rgba(0, 0, 0, 0.5);
+    --shadow-inset-light: inset 2px 5px 10px rgba(0, 0, 0, 0.25);
+    --danger: #E54142;
+    --danger-soft: rgba(229, 65, 66, 0.12);
+    --dot-inactive: rgba(255, 255, 255, 0.3);
+    --scrollbar-thumb: #2E2E33;
+    --scrollbar-thumb-hover: #3F3F46;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.contact_info{
+    width: min(1300px, 100% - 60px);
+    margin: 60px auto 0;
+    display: flex;
+}
+
+.contact_form{
+    border-radius: 10px;
+    border: 1px solid var(--border-default);
+    background-color: var(--bg-surface);
+    color: var(--text-main);
+    width: 50%;
+    height: 500px; 
+    padding: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.contact_sidebar{
+
+
+}

@@ -1,11 +1,371 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=w, initial-scale=1.0">
-    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="contact.css" />
+    <link rel="icon" href="img/icon.png">
+    <title>SerialHub</title>
+
+    <script src="https://kit.fontawesome.com/7fe7b50c86.js" crossorigin="anonymous"></script>
+    <script type="text/javascript" src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Sora:wght@100..800&display=swap"
+        rel="stylesheet" />
 </head>
+
 <body>
-    
+    <header class="header">
+        <a class="logo" href="./index.html" aria-label="SerialHub, home">
+            <svg class="logo_svg" viewBox="0 0 120 45" aria-hidden="true">
+                <text class="logo_text" x="0" y="29">SerialHub.</text>
+            </svg>
+        </a>
+
+        <nav class="nav" aria-label="Main nav">
+            <a href="./index.html" class="nav_link">Home</a>
+            <a href="./series.html" class="nav_link">Series</a>
+            <a href="./contact.html" class="nav_link" aria-current="page">Contact</a>
+        </nav>
+
+        <div class="input_container" id="search_box">
+            <i class="fa-solid fa-magnifying-glass input_icon_search" aria-hidden="true"></i>
+
+            <input class="search_bar" type="text" placeholder="Search shows, genres..."
+                aria-label="Search shows, genres" />
+
+            <button class="btn_clear" type="button" aria-label="Clear search">
+                <i class="fa-solid fa-xmark fa-lg" aria-hidden="true"></i>
+            </button>
+        </div>
+
+        <div class="header_actions">
+
+            <button class="header_btn header_btn_search" type="button" aria-label="Open search" aria-expanded="false"
+                aria-controls="search_box">
+                <i class="fa-solid fa-magnifying-glass header_btn_icon" aria-hidden="true"></i>
+            </button>
+
+            <button class="header_btn" type="button" popovertarget="notifications_panel" aria-label="Notifications">
+                <i class="fa-regular fa-bell header_btn_icon header_btn_icon_noti" aria-hidden="true"></i>
+            </button>
+
+            <button class="header_btn" type="button" popovertarget="profile_panel" aria-label="Profile">
+                <i class="fa-regular fa-user header_btn_icon" aria-hidden="true"></i>
+            </button>
+
+            <div id="notifications_panel" class="header_panel" popover="auto">
+                <div class="notifications_header">
+                    <h2 class="notifications_heading">Notifications</h2>
+                    <span class="notifications_count">2</span>
+                    <button class="notifications_mark" type="button">Mark all read</button>
+                    <button class="notifications_close" type="button" popovertarget="notifications_panel"
+                        popovertargetaction="hide" aria-label="Close"><i class="fa-solid fa-x"
+                            aria-hidden="true"></i></button>
+                </div>
+                <ul class="notifications_list">
+                    <li class="notifications_item notifications_item_unread">
+                        <a class="notifications_link" href="./detail.html">
+                            <img class="notifications_img" alt="" src="img/posters/visionquest.webp" loading="lazy">
+                            <div class="notifications_text">
+                                <div class="notifications_row">
+                                    <span class="notifications_item_title">VisionQuest</span>
+                                    <span class="notifications_item_desc">Season 1, Episode 9</span>
+                                </div>
+                                <div class="notifications_meta">
+                                    <span class="notifications_item_time">2 hours ago</span>
+                                    <span class="notifications_item_badge">New episode</span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="notifications_item notifications_item_unread">
+                        <a class="notifications_link" href="./detail.html">
+                            <img class="notifications_img" alt="" src="img/posters/jojo-steel-ball-run.webp"
+                                loading="lazy">
+                            <div class="notifications_text">
+                                <div class="notifications_row">
+                                    <span class="notifications_item_title">JoJo's Bizarre Adventure: Steel Ball
+                                        Run</span>
+                                    <span class="notifications_item_desc">Season 6, Episode 8</span>
+                                </div>
+                                <div class="notifications_meta">
+                                    <span class="notifications_item_time">1 day ago</span>
+                                    <span class="notifications_item_badge">New episode</span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="notifications_item">
+                        <a class="notifications_link" href="./detail.html">
+                            <img class="notifications_img" alt="" src="img/posters/dexter-resurrection.webp"
+                                loading="lazy">
+                            <div class="notifications_text">
+                                <div class="notifications_row">
+                                    <span class="notifications_item_title">Dexter: Resurrection</span>
+                                    <span class="notifications_item_desc">Season 2, Episode 3</span>
+                                </div>
+                                <div class="notifications_meta">
+                                    <span class="notifications_item_time">2 days ago</span>
+                                    <span class="notifications_item_badge">New episode</span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="notifications_item">
+                        <a class="notifications_link" href="./detail.html">
+                            <img class="notifications_img" alt="" src="img/posters/tulsa-king.webp" loading="lazy">
+                            <div class="notifications_text">
+                                <div class="notifications_row">
+                                    <span class="notifications_item_title">Tulsa King</span>
+                                    <span class="notifications_item_desc">Season 4, Episode 5</span>
+                                </div>
+                                <div class="notifications_meta">
+                                    <span class="notifications_item_time">2 days ago</span>
+                                    <span class="notifications_item_badge">New episode</span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="notifications_item">
+                        <a class="notifications_link" href="./detail.html">
+                            <img class="notifications_img" alt="" src="img/posters/dragon-ball-super.webp"
+                                loading="lazy">
+                            <div class="notifications_text">
+                                <div class="notifications_row">
+                                    <span class="notifications_item_title">Dragon Ball Super: Beerus</span>
+                                    <span class="notifications_item_desc">Season 1, Episode 6</span>
+                                </div>
+                                <div class="notifications_meta">
+                                    <span class="notifications_item_time">4 days ago</span>
+                                    <span class="notifications_item_badge">New episode</span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div id="profile_panel" class="header_panel" popover="auto">
+                <button class="profile_close" type="button" popovertarget="profile_panel" popovertargetaction="hide"
+                    aria-label="Close"><i class="fa-solid fa-x" aria-hidden="true"></i></button>
+
+                <div class="profile_header">
+                    <img class="profile_img" src="img/profile.webp" alt="Profile" loading="lazy">
+                    <div class="profile_info">
+                        <span class="profile_name">Alfonzo Wilson</span>
+                        <span class="profile_email">alfonzo.wilson01@gmail.com</span>
+                    </div>
+                </div>
+                <hr class="profile_divider">
+                <div>
+                    <ul class="profile_menu">
+                        <li class="profile_menu_item">
+                            <button class="profile_menu_btn" type="button">
+                                <i class="fa-regular fa-user profile_menu_icon" aria-hidden="true"></i>
+                                <span class="profile_menu_text">Profile</span>
+                            </button>
+                        </li>
+                        <li class="profile_menu_item">
+                            <button class="profile_menu_btn" type="button">
+                                <i class="fa-regular fa-heart profile_menu_icon" aria-hidden="true"></i>
+                                <span class="profile_menu_text">My watchlist</span>
+                            </button>
+                        </li>
+                        <li class="profile_menu_item">
+                            <button class="profile_menu_btn" type="button">
+                                <i class="fa-solid fa-wallet profile_menu_icon" aria-hidden="true"></i>
+                                <span class="profile_menu_text">Subscription</span>
+                            </button>
+                        </li>
+                        <li class="profile_menu_item">
+                            <button class="profile_menu_btn" type="button">
+                                <i class="fa-solid fa-gear profile_menu_icon" aria-hidden="true"></i>
+                                <span class="profile_menu_text">Settings</span>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+                <hr class="profile_divider">
+                <div class="profile_authentication">
+                    <button type="button" class="profile_authentication_btn"><i
+                            class="fa-solid fa-arrow-right-from-bracket profile_authentication_icon"
+                            aria-hidden="true"></i>Sign
+                        in</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="tabs" aria-label="Mobile nav">
+        <a href="./index.html" class="tabs_link">Home</a>
+        <a href="./series.html" class="tabs_link">Series</a>
+        <a href="./contact.html" class="tabs_link" aria-current="page">Contact</a>
+    </nav>
+
+    <main>
+        <section class="contact">
+            <form class="contact_form" action="mailto:your-email@gmail.com" method="post" enctype="text/plain">
+                <header class="contact_form_header">
+                    <h1 class="contact_title">Get in touch</h1>
+                    <p class="contact_lead">Found a bug, a wrong rating or a series that's missing? Write to me, I read
+                        everything.</p>
+                </header>
+
+                <div class="contact_fields">
+                    <div class="contact_field">
+                        <label class="contact_label" for="contact_name">Name <span
+                                class="contact_required">*</span></label>
+                        <input class="contact_input" id="contact_name" name="name" type="text" placeholder="Your name"
+                            autocomplete="name" required>
+                    </div>
+
+                    <div class="contact_field">
+                        <label class="contact_label" for="contact_email">Email <span
+                                class="contact_required">*</span></label>
+                        <input class="contact_input" id="contact_email" name="email" type="email"
+                            placeholder="you@example.com" autocomplete="email" required>
+                    </div>
+
+                    <div class="contact_field contact_field_wide">
+                        <label class="contact_label" for="contact_topic">Topic <span
+                                class="contact_required">*</span></label>
+                        <select class="contact_select" id="contact_topic" name="topic" required>
+                            <option value="" disabled selected>Choose a topic</option>
+                            <option value="bug">Bug on the site</option>
+                            <option value="missing">Missing series</option>
+                            <option value="info">Wrong info or rating</option>
+                            <option value="other">Something else</option>
+                        </select>
+                    </div>
+
+                    <div class="contact_field contact_field_wide">
+                        <label class="contact_label" for="contact_message">Message <span
+                                class="contact_required">*</span></label>
+                        <textarea class="contact_textarea" id="contact_message" name="message" rows="6"
+                            placeholder="What's on your mind?" required></textarea>
+                    </div>
+                </div>
+
+                <label class="contact_consent">
+                    <input class="contact_checkbox" type="checkbox" name="consent" required>
+                    <span class="contact_consent_text">I agree that my email will be used only to reply to this
+                        message.</span>
+                </label>
+
+                <label>
+                    <input class="contact_checkbox" type="checkbox" name="consent" required>
+                    <span class="contact_consent_text">I agree to the processing of my personal data for the purpose of handling my inquiry, in
+                        accordance with SerialHub.'s <a href="#">Privacy Policy</a>.</span>
+                </label>
+
+                <label>
+                    <input class="contact_checkbox" type="checkbox" name="consent" required>
+                    <span>I would like to receive updates, news, and special offers from SerialHub. via
+                        email.</span>
+                </label>
+
+                <label>
+                    <input class="contact_checkbox" type="checkbox" name="consent" required>
+                    <span>I have read and accept SerialHub.'s <a href="#">Terms of Service</a> and confirm that the
+                        information provided above is accurate.</span>
+                </label>
+
+                <button class="contact_submit" type="submit">Send message<i class="fa-solid fa-angle-right"
+                        aria-hidden="true"></i></button>
+            </form>
+
+            <aside class="contact_aside">
+                <section class="contact_block">
+                    <h2 class="contact_block_title">Direct contact</h2>
+
+                    <a class="contact_row contact_row_link" href="mailto:your-email@gmail.com">
+                        <i class="fa-regular fa-envelope contact_row_icon" aria-hidden="true"></i>
+                        <span class="contact_row_text">
+                            <span class="contact_row_label">Email</span>
+                            <span class="contact_row_value">matejsutek123@gmail.com</span>
+                        </span>
+                        <i class="fa-solid fa-chevron-right contact_row_arrow" aria-hidden="true"></i>
+                    </a>
+
+                    <div class="contact_row">
+                        <i class="fa-regular fa-user contact_row_icon" aria-hidden="true"></i>
+                        <span class="contact_row_text">
+                            <span class="contact_row_label">Author</span>
+                            <span class="contact_row_value">Jozef Lisko</span>
+                        </span>
+                    </div>
+                </section>
+
+                <section class="contact_block">
+                    <h2 class="contact_block_title">Download</h2>
+
+                    <a class="contact_row contact_row_link" href="files/top-10-serialhub.pdf" download>
+                        <i class="fa-regular fa-file-pdf contact_row_icon" aria-hidden="true"></i>
+                        <span class="contact_row_text">
+                            <span class="contact_row_label">PDF</span>
+                            <span class="contact_row_value">Top 10 SerialHub.</span>
+                        </span>
+                        <span class="contact_download_btn"><i class="fa-solid fa-download"
+                                aria-hidden="true"></i>Download</span>
+                    </a>
+                </section>
+
+                <section class="contact_block">
+                    <h2 class="contact_block_title">Elsewhere</h2>
+
+                    <ul class="contact_links">
+                        <li class="contact_links_item">
+                            <a class="contact_external" href="https://www.imdb.com/" target="_blank"
+                                rel="noopener noreferrer">
+                                <i class="fa-brands fa-imdb contact_external_icon" aria-hidden="true"></i>
+                                <span class="contact_external_text">
+                                    <span class="contact_external_name">IMDb</span>
+                                    <span class="contact_external_desc">Where the ratings come from</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square contact_external_arrow"
+                                    aria-hidden="true"></i>
+                            </a>
+                        </li>
+                        <li class="contact_links_item">
+                            <a class="contact_external" href="https://github.com/" target="_blank"
+                                rel="noopener noreferrer">
+                                <i class="fa-brands fa-github contact_external_icon" aria-hidden="true"></i>
+                                <span class="contact_external_text">
+                                    <span class="contact_external_name">GitHub</span>
+                                    <span class="contact_external_desc">Source code of this site</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square contact_external_arrow"
+                                    aria-hidden="true"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+            </aside>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer_container">
+
+            <div class="footer_text">
+                <span class="footer_line">© 2026 <span class="footer_title">SerialHub.</span></span>
+                <br class="footer_br">
+                <span class="footer_line">All rights reserved</span>
+            </div>
+
+            <nav class="footer_nav">
+                <a class="footer_link" href="#">Info</a>
+                <a class="footer_link" href="contact.html">Contact</a>
+                <a class="footer_link" href="#">Privacy Policy</a>
+                <a class="footer_link" href="#">Terms of Use</a>
+            </nav>
+        </div>
+    </footer>
 </body>
+
 </html>
