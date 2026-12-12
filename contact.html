@@ -213,27 +213,28 @@
             <form class="contact_form" action="mailto:your-email@gmail.com" method="post" enctype="text/plain">
                 <header class="contact_form_header">
                     <h1 class="contact_title">Get in touch</h1>
-                    <p class="contact_lead">Found a bug, a wrong rating or a series that's missing? Write to me, I read
-                        everything.</p>
+                    <p class="contact_lead">Found a bug, a wrong rating or a series that's missing?</p>
                 </header>
+
+                <hr class="contact_divider">
 
                 <div class="contact_fields">
                     <div class="contact_field">
-                        <label class="contact_label" for="contact_name">Name <span
+                        <label class="contact_label" for="contact_name">Name<span
                                 class="contact_required">*</span></label>
                         <input class="contact_input" id="contact_name" name="name" type="text" placeholder="Your name"
                             autocomplete="name" required>
                     </div>
 
                     <div class="contact_field">
-                        <label class="contact_label" for="contact_email">Email <span
+                        <label class="contact_label" for="contact_email">Email<span
                                 class="contact_required">*</span></label>
                         <input class="contact_input" id="contact_email" name="email" type="email"
                             placeholder="you@example.com" autocomplete="email" required>
                     </div>
 
                     <div class="contact_field contact_field_wide">
-                        <label class="contact_label" for="contact_topic">Topic <span
+                        <label class="contact_label" for="contact_topic">Topic<span
                                 class="contact_required">*</span></label>
                         <select class="contact_select" id="contact_topic" name="topic" required>
                             <option value="" disabled selected>Choose a topic</option>
@@ -245,7 +246,7 @@
                     </div>
 
                     <div class="contact_field contact_field_wide">
-                        <label class="contact_label" for="contact_message">Message <span
+                        <label class="contact_label" for="contact_message">Message<span
                                 class="contact_required">*</span></label>
                         <textarea class="contact_textarea" id="contact_message" name="message" rows="6"
                             placeholder="What's on your mind?" required></textarea>
@@ -258,26 +259,29 @@
                         message.</span>
                 </label>
 
-                <label>
+                <label class="contact_consent">
                     <input class="contact_checkbox" type="checkbox" name="consent" required>
-                    <span class="contact_consent_text">I agree to the processing of my personal data for the purpose of handling my inquiry, in
+                    <span class="contact_consent_text">I agree to the processing of my personal data for the purpose of
+                        handling my inquiry, in
                         accordance with SerialHub.'s <a href="#">Privacy Policy</a>.</span>
                 </label>
 
-                <label>
+                <label class="contact_consent">
                     <input class="contact_checkbox" type="checkbox" name="consent" required>
-                    <span>I would like to receive updates, news, and special offers from SerialHub. via
+                    <span class="contact_consent_text">I would like to receive updates, news, and special offers from
+                        SerialHub. via
                         email.</span>
                 </label>
 
-                <label>
+                <label class="contact_consent">
                     <input class="contact_checkbox" type="checkbox" name="consent" required>
-                    <span>I have read and accept SerialHub.'s <a href="#">Terms of Service</a> and confirm that the
+                    <span class="contact_consent_text">I have read and accept SerialHub.'s <a href="#">Terms of
+                            Service</a> and confirm that the
                         information provided above is accurate.</span>
                 </label>
 
-                <button class="contact_submit" type="submit">Send message<i class="fa-solid fa-angle-right"
-                        aria-hidden="true"></i></button>
+                <button class="contact_submit" type="submit">Send message<i
+                        class="fa-solid fa-angle-right contact_submit_icon" aria-hidden="true"></i></button>
             </form>
 
             <aside class="contact_aside">
@@ -349,6 +353,7 @@
             </aside>
         </section>
     </main>
+
     <footer class="footer">
         <div class="footer_container">
 

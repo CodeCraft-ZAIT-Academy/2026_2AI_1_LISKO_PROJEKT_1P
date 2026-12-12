@@ -295,13 +295,18 @@ document.addEventListener("DOMContentLoaded", () => {
     date.dateTime = series.year;
     date.textContent = series.year;
     meta.appendChild(date);
+    const genres = document.createElement("div");
+    genres.className = "series_genres";
+    meta.appendChild(genres);
+
     series.genres.forEach((genreName) => {
       const genre = document.createElement("span");
       genre.className = "series_genre";
       genre.textContent = genreName;
-      meta.appendChild(genre);
+      genres.appendChild(genre);
     });
     info.append(top, meta);
+  
 
     const rating = document.createElement("div");
     rating.className = "series_rating";

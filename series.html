@@ -210,26 +210,30 @@
 
     <main>
         <section class="series_toolbar">
+
             <nav class="series_sort">
                 <button class="sort_btn sort_btn_active" type="button" data-sort="rating"><i
-                        class="fa-solid fa-arrow-trend-up fa-xs sort_btn_icon"></i>Top Rated</button>
-                <button class="sort_btn" type="button" data-sort="newest"><i class="fa-regular fa-clock fa-xs sort_btn_icon"></i>Newest
-                    First</button>
+                        class="fa-solid fa-arrow-trend-up fa-xs sort_btn_icon"></i><span>Rated</span></button>
+                <button class="sort_btn" type="button" data-sort="newest"><i
+                        class="fa-regular fa-clock fa-xs sort_btn_icon"></i><span>Newest First</span></button>
                 <button class="sort_btn" type="button" data-sort="oldest"><i
-                        class="fa-solid fa-arrow-up-short-wide fa-xs sort_btn_icon"></i>Oldest First</button>
-                <button class="sort_btn" type="button" data-sort="az"><i class="fa-solid fa-up-down fa-xs sort_btn_icon"></i>A -
-                    Z</button>
+                        class="fa-solid fa-arrow-up-short-wide fa-xs sort_btn_icon"></i><span>First</span></button>
+                <button class="sort_btn" type="button" data-sort="az"><i
+                        class="fa-solid fa-up-down fa-xs sort_btn_icon"></i><span>A - Z</span></button>
             </nav>
 
-            <nav class="series_filter">
-                <button class="filters_btn" type="button" popovertarget="filters_popover">Filters<i
-                        class="fa-solid fa-chevron-down fa-xs filters_btn_icon"></i></button>
-            </nav>
+            <div class="series_filter_container">
+                <nav class="series_filter">
+                    <button class="filters_btn" type="button" popovertarget="filters_popover">Filters<i
+                            class="fa-solid fa-chevron-down fa-xs filters_btn_icon"></i></button>
+                </nav>
 
-            <nav class="series_filter_clear">
-                <button class="filters_clear_btn" type="button"><i
-                        class="fa-solid fa-arrow-rotate-right fa-xs filters_clear_btn_icon"></i>Clear Filters</button>
-            </nav>
+                <nav class="series_filter_clear">
+                    <button class="filters_clear_btn" type="button"><i
+                            class="fa-solid fa-arrow-rotate-right fa-xs filters_clear_btn_icon"></i>Clear
+                        Filters</button>
+                </nav>
+            </div>
 
             <div id="filters_popover" class="filters_popover" popover="auto">
                 <div class="filters_header">

@@ -79,12 +79,12 @@
 
 .sort_btn_icon,
 .filters_clear_btn_icon {
-    margin-right: 3px;
+    margin-right: 4px;
 }
 
 .filters_btn_icon {
     margin-inline-end: auto;
-    margin-left: 3px;
+    margin-left: 4px;
 }
 
 .sort_btn_active {
@@ -368,6 +368,7 @@
     object-fit: cover;
     backface-visibility: hidden;
     flex-shrink: 0;
+
 }
 
 .series_info {
@@ -377,8 +378,8 @@
 }
 
 .series_top {
-    display: grid;
-    grid-row: 1fr;
+    display: flex;
+    flex-direction: column;
 }
 
 .series_title {
@@ -387,6 +388,11 @@
     font-family: inherit;
     font-weight: 700;
     margin: 0;
+    max-width: 150px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+
 }
 
 .series_seasons,
@@ -422,11 +428,16 @@
     font-weight: 500;
 }
 
+.series_genres {
+    display: flex;
+}
+
 .series_genre {
     color: var(--text-secondary);
-    font-size: 14px;
+    font-size: 15px;
     font-family: inherit;
     font-weight: 500;
+    margin-right: 10px;
 }
 
 .series_rating {
@@ -453,4 +464,62 @@
     font-size: 15px;
     font-family: inherit;
     font-weight: 500;
+}
+
+/* Media */
+
+@media (max-width: 927px) {
+    .series_toolbar {
+        width: min(1300px, 100% - 15px);
+        flex-direction: column;
+        margin: 20px auto 0;
+        align-items: center;
+    }
+
+    .series_filter_container {
+        display: inline-flex;
+        gap: 10px;
+    }
+
+    .sort_btn,
+    .filters_btn,
+    .filters_clear_btn {
+        font-size: 15px;
+    }
+
+    .filters_popover {
+        width: min(640px, calc(100vw - 15px));
+        max-width: calc(100vw - 30px);
+        inset: auto;
+        top: calc(anchor(top) + 210px);
+        right: calc(anchor(left) - 150px);
+    }
+
+    .filters_group {
+        flex-direction: column;
+    }
+
+    .series_grid {
+        width: min(1300px, 100% - 15px);
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        margin: 15px auto 0;
+    }
+
+    .series_img {
+        height: 155px;
+    }
+
+    .series_episodes {
+        display: flex;
+        margin-left: 0px;
+    }
+
+    .series_meta {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .rating_value {
+        font-size: 14px;
+    }
 }
