@@ -22,36 +22,6 @@ document.querySelectorAll('.top_ten_slider, .row_slider').forEach((slider) => {
   update();
 });
 
-// Banner sliders
-(() => {
-  const slider = document.querySelector('.new_series_slider');
-  if (!slider) return;
-
-  const list = slider.querySelector('.new_series_list');
-  const prev = slider.querySelector('.slider_btn_prev');
-  const next = slider.querySelector('.slider_btn_next');
-  const dots = slider.querySelectorAll('.new_series_dot');
-  const count = list.children.length;
-
-  const current = () => Math.round(list.scrollLeft / list.clientWidth);
-
-  const update = () => {
-    const i = current();
-    prev.disabled = i <= 0;
-    next.disabled = i >= count - 1;
-    dots.forEach((d, n) => d.classList.toggle('new_series_dot_active', n === i));
-  };
-
-  prev.addEventListener('click', () =>
-    list.scrollTo({ left: (current() - 1) * list.clientWidth, behavior: 'smooth' })
-  );
-  next.addEventListener('click', () =>
-    list.scrollTo({ left: (current() + 1) * list.clientWidth, behavior: 'smooth' })
-  );
-
-  list.addEventListener('scroll', update, { passive: true });
-  update();
-})();
 
 // Search x mark 
 (() => {

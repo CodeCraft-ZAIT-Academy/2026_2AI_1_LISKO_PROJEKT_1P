@@ -13,8 +13,8 @@
     --bg-glass-active: rgba(255, 255, 255, 0.12);
     --accent-bright: #789FFF;
     --accent-bright-soft: rgba(120, 159, 255, 0.75);
-    --accent-primary: #3366FF;
-    --accent-primary-hover: #2552DB;
+    --accent-primary: #3366ffcb;
+    --accent-primary-hover: #2553dbee;
     --accent-primary-soft: rgba(51, 102, 255, 0.22);
     --text-main: #F4F4F5;
     --text-bright: #FFFFFF;
@@ -36,6 +36,8 @@
 
 body {
     min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     background-color: var(--bg-body);
     background-repeat: no-repeat;
     background-attachment: fixed;
@@ -1097,10 +1099,12 @@ body {
 
 /* Footer */
 .footer {
+    height: 100%;
     width: 100%;
     background-color: var(--bg-footer);
-    margin: 40px auto 0;
     padding: 25px;
+    margin: 40px auto 0;
+    margin-top: auto;
 }
 
 .footer_container {

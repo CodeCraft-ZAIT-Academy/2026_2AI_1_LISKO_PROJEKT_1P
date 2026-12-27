@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=w, initial-scale=1.0">
+    <meta name="viewport" content="width=width, initial-scale=1.0">
 
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="contact.css" />
@@ -210,97 +210,91 @@
 
     <main>
         <section class="contact">
-            <form class="contact_form" action="mailto:your-email@gmail.com" method="post" enctype="text/plain">
+            <form class="contact_form" action="mailto:serialhubinfo@gmail.com" method="post" enctype="text/plain">
                 <header class="contact_form_header">
-                    <h1 class="contact_title">Get in touch</h1>
-                    <p class="contact_lead">Found a bug, a wrong rating or a series that's missing?</p>
+                    <h1 class="contact_title">Share Your Feedback</h1>
+                    <p class="contact_lead">Spotted a bug, a weird rating, or a missing show?</p>
                 </header>
 
                 <hr class="contact_divider">
 
                 <div class="contact_fields">
                     <div class="contact_field">
-                        <label class="contact_label" for="contact_name">Name<span
-                                class="contact_required">*</span></label>
+                        <label class="contact_label_first" for="contact_name">Full name<span class="contact_required"
+                                aria-hidden="true">*</span></label>
                         <input class="contact_input" id="contact_name" name="name" type="text" placeholder="Your name"
                             autocomplete="name" required>
                     </div>
 
                     <div class="contact_field">
-                        <label class="contact_label" for="contact_email">Email<span
-                                class="contact_required">*</span></label>
+                        <label class="contact_label" for="contact_email">Email<span class="contact_required"
+                                aria-hidden="true">*</span></label>
                         <input class="contact_input" id="contact_email" name="email" type="email"
-                            placeholder="you@example.com" autocomplete="email" required>
+                            placeholder="name@example.com" autocomplete="email" required>
                     </div>
 
-                    <div class="contact_field contact_field_wide">
-                        <label class="contact_label" for="contact_topic">Topic<span
-                                class="contact_required">*</span></label>
+                    <div class="contact_field">
+                        <label class="contact_label" for="contact_topic">Topic<span class="contact_required"
+                                aria-hidden="true">*</span></label>
                         <select class="contact_select" id="contact_topic" name="topic" required>
-                            <option value="" disabled selected>Choose a topic</option>
+                            <option value="" disabled selected hidden>What's the problem about?</option>
                             <option value="bug">Bug on the site</option>
-                            <option value="missing">Missing series</option>
+                            <option value="missing">Missing series or episode</option>
                             <option value="info">Wrong info or rating</option>
+                            <option value="broken_media">Broken video or link</option>
+                            <option value="suggestion">Feature request</option>
                             <option value="other">Something else</option>
                         </select>
                     </div>
 
-                    <div class="contact_field contact_field_wide">
-                        <label class="contact_label" for="contact_message">Message<span
-                                class="contact_required">*</span></label>
-                        <textarea class="contact_textarea" id="contact_message" name="message" rows="6"
-                            placeholder="What's on your mind?" required></textarea>
+                    <div class="contact_field">
+                        <label class="contact_label" for="contact_message">Message<span class="contact_required"
+                                aria-hidden="true">*</span></label>
+                        <textarea class="contact_textarea" id="contact_message" name="message" rows="5"
+                            placeholder="Describe the issue or tell us what we should add..." required></textarea>
                     </div>
                 </div>
 
-                <label class="contact_consent">
-                    <input class="contact_checkbox" type="checkbox" name="consent" required>
-                    <span class="contact_consent_text">I agree that my email will be used only to reply to this
-                        message.</span>
-                </label>
-
-                <label class="contact_consent">
-                    <input class="contact_checkbox" type="checkbox" name="consent" required>
-                    <span class="contact_consent_text">I agree to the processing of my personal data for the purpose of
-                        handling my inquiry, in
-                        accordance with SerialHub.'s <a href="#">Privacy Policy</a>.</span>
-                </label>
-
-                <label class="contact_consent">
-                    <input class="contact_checkbox" type="checkbox" name="consent" required>
+                <label class="contact_consent" for="consent_marketing">
+                    <input class="contact_checkbox" type="checkbox" id="consent_marketing" name="consent_marketing">
                     <span class="contact_consent_text">I would like to receive updates, news, and special offers from
-                        SerialHub. via
-                        email.</span>
+                        SerialHub.</span>
                 </label>
 
-                <label class="contact_consent">
-                    <input class="contact_checkbox" type="checkbox" name="consent" required>
-                    <span class="contact_consent_text">I have read and accept SerialHub.'s <a href="#">Terms of
-                            Service</a> and confirm that the
-                        information provided above is accurate.</span>
+                <label class="contact_consent" for="consent_legal">
+                    <input class="contact_checkbox" type="checkbox" id="consent_legal" name="consent_legal" required>
+                    <span class="contact_consent_text">I agree to the processing of my personal data in
+                        accordance with SerialHub's <a href="#">Privacy Policy</a>.</span>
                 </label>
 
-                <button class="contact_submit" type="submit">Send message<i
+                <label class="contact_consent" for="consent_legal">
+                    <input class="contact_checkbox" type="checkbox" id="consent_legal" name="consent_legal" required>
+                    <span class="contact_consent_text">I have read and accept SerialHub's <a href="#">Terms of
+                            Service</a>.</span>
+                </label>
+
+                <button class="contact_submit" type="submit">Submit<i
                         class="fa-solid fa-angle-right contact_submit_icon" aria-hidden="true"></i></button>
             </form>
 
             <aside class="contact_aside">
                 <section class="contact_block">
-                    <h2 class="contact_block_title">Direct contact</h2>
+                    <h2 class="contact_block_title">Reach out</h2>
 
-                    <a class="contact_row contact_row_link" href="mailto:your-email@gmail.com">
+                    <a class="contact_row contact_row_link" href="mailto:serialhubinfo@gmail.com">
                         <i class="fa-regular fa-envelope contact_row_icon" aria-hidden="true"></i>
+
                         <span class="contact_row_text">
-                            <span class="contact_row_label">Email</span>
-                            <span class="contact_row_value">matejsutek123@gmail.com</span>
+                            <span class="contact_row_label">Email:</span>
+                            <span class="contact_row_value">serialhubinfo@gmail.com</span>
                         </span>
-                        <i class="fa-solid fa-chevron-right contact_row_arrow" aria-hidden="true"></i>
                     </a>
 
                     <div class="contact_row">
                         <i class="fa-regular fa-user contact_row_icon" aria-hidden="true"></i>
+
                         <span class="contact_row_text">
-                            <span class="contact_row_label">Author</span>
+                            <span class="contact_row_label">Made by</span>
                             <span class="contact_row_value">Jozef Lisko</span>
                         </span>
                     </div>
@@ -311,39 +305,39 @@
 
                     <a class="contact_row contact_row_link" href="files/top-10-serialhub.pdf" download>
                         <i class="fa-regular fa-file-pdf contact_row_icon" aria-hidden="true"></i>
+
                         <span class="contact_row_text">
-                            <span class="contact_row_label">PDF</span>
-                            <span class="contact_row_value">Top 10 SerialHub.</span>
+                            <span class="contact_row_value">Top 10 SerialHub</span>
+                            <i class="fa-solid fa-download contact_row_arrow" aria-hidden="true"></i>
                         </span>
-                        <span class="contact_download_btn"><i class="fa-solid fa-download"
-                                aria-hidden="true"></i>Download</span>
                     </a>
                 </section>
 
                 <section class="contact_block">
-                    <h2 class="contact_block_title">Elsewhere</h2>
+                    <h2 class="contact_block_title">Links</h2>
 
                     <ul class="contact_links">
                         <li class="contact_links_item">
                             <a class="contact_external" href="https://www.imdb.com/" target="_blank"
                                 rel="noopener noreferrer">
+
                                 <i class="fa-brands fa-imdb contact_external_icon" aria-hidden="true"></i>
-                                <span class="contact_external_text">
-                                    <span class="contact_external_name">IMDb</span>
-                                    <span class="contact_external_desc">Where the ratings come from</span>
-                                </span>
+
+                                <span class="contact_external_name">IMDb ratings</span>
+
                                 <i class="fa-solid fa-arrow-up-right-from-square contact_external_arrow"
                                     aria-hidden="true"></i>
                             </a>
                         </li>
+
                         <li class="contact_links_item">
                             <a class="contact_external" href="https://github.com/" target="_blank"
                                 rel="noopener noreferrer">
+
                                 <i class="fa-brands fa-github contact_external_icon" aria-hidden="true"></i>
-                                <span class="contact_external_text">
-                                    <span class="contact_external_name">GitHub</span>
-                                    <span class="contact_external_desc">Source code of this site</span>
-                                </span>
+
+                                <span class="contact_external_name">GitHub source code</span>
+
                                 <i class="fa-solid fa-arrow-up-right-from-square contact_external_arrow"
                                     aria-hidden="true"></i>
                             </a>
